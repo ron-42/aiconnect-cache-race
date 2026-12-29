@@ -62,7 +62,7 @@ function simulatedWallet(kind) {
       return {
         message: asks
           ? { role: 'assistant', content: '', toolCalls: [{ id: `call_${calls}`, name: 'search_docs', arguments: { query: 'react' } }] }
-          : { role: 'assistant', content: 'A simulated answer.' },
+          : { role: 'assistant', content: 'A simulated answer. See [the docs](https://tensorpass.app/docs).' },
         finishReason: asks ? 'toolCalls' : 'stop', model: 'claude-haiku-5-5',
         usage: kind === 'missing' ? undefined : { inputTokens, outputTokens: 40, cachedInputTokens: kind === 'on' && calls > 1 ? inputTokens - 900 : 0 },
       };

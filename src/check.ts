@@ -20,6 +20,8 @@ export interface Call {
 }
 
 const guide = docs.slice(0, 4).map((page) => `${page.title}\n${page.text}`).join('\n\n').slice(0, 9000);
+// The answer guard stops a link to any host the site did not allow, so the hosts of the docs are allowed.
+const LINK_HOSTS = [...new Set(docs.flatMap((page) => [...page.text.matchAll(/https?:\/\/([a-z0-9.-]+)/gi)].map((match) => match[1].toLowerCase())))];
 const words = (text: string) => text.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [];
 
 function search(query: unknown) {
@@ -59,9 +61,9 @@ export async function runCheck(session: ProviderSession, onCall: (call: Call) =>
   // A new id at the start of each run, so no run reads a cache an earlier run wrote.
   let messages: Parameters<typeof runConversation>[0]['messages'] = [{
     role: 'system',
-    content: `Run ${crypto.randomUUID()}. You answer questions about AI Connect in under 80 words. Search the docs, read one page, then answer.\n\nSite guide:\n${guide}`,
+    content: `Run ${crypto.randomUUID()}. You answer questions about AI Connect in under 80 words. Search the docs, read one page, then answer. Write no links.\n\nSite guide:\n${guide}`,
   }];
-  const guard = createChatGuard();
+  const guard = createChatGuard({ allowedLinkHosts: LINK_HOSTS });
   for (const text of QUESTIONS) {
     question += 1;
     const asked = { role: 'user' as const, content: text };

@@ -12,3 +12,4 @@
 - OpenRouter visitors on the page get Claude Sonnet 5.6, the model of our probe. The default, `openrouter/auto`, would not test Claude.
 - The browser proof sets `openRouterModel` in the demo as the page loads, because the demo has no setting for it. The checkout was not edited.
 - The browser proof runs on Playwright 1.66.1 from this repo. The demo's own version had no browser installed.
+- The check on your own account now allows links to the hosts of the docs. The first real wallet run stopped after 2 calls because the answer guard blocked a link. That run is not used.
