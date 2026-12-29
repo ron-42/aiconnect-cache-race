@@ -22,4 +22,4 @@
 
 ## Searches for secrets
 
-See the end of `STATUS.md`.
+See the row "Secrets" in `STATUS.md`.

@@ -73,7 +73,7 @@ export function Chart({ shown }: { shown: number }) {
           })}
         </svg>
         {point && point.question > 0 && (
-          <div className="tip" role="status" style={{ left: Math.min(Math.max(x(point.question), 84), width - 84) }}>
+          <div className={`tip ${point.question > 2 ? 'before' : 'after'}`} role="status" style={{ left: x(point.question) }}>
             <strong>After question {point.question}</strong>
             {ARMS.map(({ name, title }) => <span key={name} className={name}><i aria-hidden="true" />{title}: {cents(point[name].inputCost)}</span>)}
           </div>
