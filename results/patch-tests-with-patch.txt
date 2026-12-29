@@ -1,0 +1,47 @@
+New tests with the patch on d7b0f1ef61cf7f040953a896c53c20bd8f30a435, 2026-12-28T20:19:59Z
+✔ the proof of work finds the number, and finds none past maxNumber (10.883917ms)
+✔ a browser that says a program drives it is read as automated (0.174666ms)
+✔ the free answers solve the proof once, answer with the pass and the fingerprint, and follow the count (25.898833ms)
+✔ the last answer ends the free answers, and a page opened later knows it without asking (5.8975ms)
+✔ a refusal of the gateway ends the free answers with its code until its retry-after (0.74725ms)
+✔ a pass the gateway no longer takes is replaced once (10.747291ms)
+✔ the gateway codes of the free answers read as the free failures (0.056625ms)
+✔ the free answers answer the page only without a wallet or an account (0.05825ms)
+✔ a question stopped during the proof of work leaves the free answers for the next one (5.597417ms)
+✔ two questions asked at once both read the refusal of the pass they share (0.268167ms)
+✔ a question whose tools take three steps sends the step that writes its answer with the same pass once the count reached 0, and a new question then gets the refusal without asking the gateway (6.575875ms)
+✔ a gateway that refuses every call made with none left, as plan.tensorpass.app did until 21 December 2026, refuses the step after the third, and the page asks for no new proof (5.579375ms)
+✔ OpenRouter's sign in carries the callback and the challenge, and its code becomes a key (11.086625ms)
+✔ an OpenRouter code it refuses fails the exchange with its message (0.320125ms)
+✔ an OpenRouter key's page is named by the SHA-256 of the key, which its sign out leaves active (2.848292ms)
+✔ an OpenRouter model reads what OpenRouter's catalog lists as its input modalities (0.419ms)
+✔ a model OpenRouter's catalog does not list leaves what it reads unknown (0.129833ms)
+✔ an OpenRouter chat on a Claude model asks Claude to cache the conversation (3.095833ms)
+✔ an OpenRouter chat on the Auto Router or another provider's model sends no cache field (0.664083ms)
+✔ TensorPass's sign in names the site key and trades the code with its verifier and address (0.316917ms)
+✔ a renewal the gateway limits keeps the credential and says the account is limited (0.546583ms)
+✔ a renewal the page cannot send keeps the credential and says the gateway could not be reached (0.157791ms)
+✔ a TensorPass token near its end is renewed before the chat, which asks for the plan's level (0.339917ms)
+✔ a refresh token the gateway refuses signs the visitor out, and sign out revokes the refresh token (0.284166ms)
+✔ a refresh token another tab spent while the renewal was on its way keeps the visitor signed in (0.214583ms)
+✔ a refused refresh token that is still the one stored signs the visitor out of it (0.169834ms)
+✔ a renewal that lands after a sign in in another tab keeps the newer credential (0.199666ms)
+✔ a renewal the gateway never answers ends at its limit, and another tab then renews (21.45575ms)
+✔ a renewal whose answer stops in its middle keeps the credential at its limit (20.546875ms)
+✔ Stop ends a question while its token's renewal waits for the gateway, which saves it later (2.868875ms)
+✔ Stop ends a question while the renewal after a refused token waits, and lets go of the refusal (1.531333ms)
+✔ a TensorPass account without a plan reads the plans and the billing page with its web token (0.358375ms)
+✔ a plan call or a code exchange the page cannot send says the gateway could not be reached (0.108542ms)
+✔ a code exchange the page stopped keeps its abort (0.062166ms)
+✔ a plan reply with no status or no list of plans fails with provider_down (0.184292ms)
+✔ a plan reply whose body is not a JSON object fails with a wallet error (0.270542ms)
+✔ a developer's devId goes with the sign in and in a header on every call to the gateway (0.293291ms)
+✔ a second chat whose 401 came from an earlier token reuses the renewed token (0.383458ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 660.095833

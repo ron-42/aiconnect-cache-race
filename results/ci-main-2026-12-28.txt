@@ -1,0 +1,14 @@
+Upstream main 24311fb, version 0.1.29, clean tree, 2026-12-28
+Node v26.15.1, npm 11.21.3, macOS 27.3 arm64, npm ci --ignore-scripts
+
+audit exit=0 1s
+lint exit=0 5s
+typecheck exit=0 5s
+build exit=0 6s
+test exit=0 15s
+
+ℹ tests 2716
+ℹ pass 2716
+ℹ fail 0
+ℹ skipped 0
+ℹ duration_ms 14856.078458

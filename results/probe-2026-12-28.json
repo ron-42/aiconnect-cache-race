@@ -1,0 +1,3740 @@
+{
+  "aiconnectCommit": "24311fbb32c3eb40ed950b17cacc3278eb0309df",
+  "startedAt": "2026-12-28T17:37:44.603Z",
+  "field": {
+    "cache_control": {
+      "type": "ephemeral"
+    }
+  },
+  "maxTokens": 32,
+  "budget": 1,
+  "spent": 0.1970642663599999,
+  "estimate": {
+    "rows": [
+      {
+        "model": "anthropic/claude-sonnet-5.6",
+        "calls": 4,
+        "usual": 0.035149,
+        "most": 0.06725857142857145
+      },
+      {
+        "model": "~anthropic/claude-sonnet-latest",
+        "calls": 4,
+        "usual": 0.035149,
+        "most": 0.06725857142857145
+      },
+      {
+        "model": "openai/gpt-6.1-terra",
+        "calls": 12,
+        "usual": 0.0527235,
+        "most": 0.10088785714285717
+      },
+      {
+        "model": "google/gemini-3.8-flash",
+        "calls": 12,
+        "usual": 0.040956712500000006,
+        "most": 0.06690278571428573
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "calls": 12,
+        "usual": 0.00267852,
+        "most": 0.004050874285714286
+      },
+      {
+        "model": "qwen/qwen3.8-flash",
+        "calls": 12,
+        "usual": 0.008124300000000001,
+        "most": 0.016015337142857144
+      },
+      {
+        "model": "openrouter/auto",
+        "calls": 20,
+        "usual": 0.17574499999999998,
+        "most": 1.345171428571429
+      }
+    ],
+    "usual": 0.3505260325,
+    "most": 1.667545425714286
+  },
+  "prices": {
+    "anthropic/claude-sonnet-5.6": {
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025
+    },
+    "~anthropic/claude-sonnet-latest": {
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025
+    },
+    "openai/gpt-6.1-terra": {
+      "input": 0.000001,
+      "output": 0.000005,
+      "cacheRead": 5e-8,
+      "cacheWrite": 0.00000125
+    },
+    "google/gemini-3.8-flash": {
+      "input": 8.25e-7,
+      "output": 0.000004125,
+      "cacheRead": 8.25e-8,
+      "cacheWrite": 4.16666666666667e-8
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "input": 5e-8,
+      "output": 2.4e-7,
+      "cacheRead": 1.8e-8,
+      "cacheWrite": 5e-8
+    },
+    "qwen/qwen3.8-flash": {
+      "input": 1.5e-7,
+      "output": 4.7e-7,
+      "cacheRead": 1.6e-8,
+      "cacheWrite": 2e-7
+    },
+    "openrouter/auto": {
+      "input": -1,
+      "output": -1,
+      "cacheRead": -1,
+      "cacheWrite": -1
+    }
+  },
+  "finishedAt": "2026-12-28T17:38:28.869Z",
+  "skipped": [],
+  "summary": {
+    "models": [
+      {
+        "model": "anthropic/claude-sonnet-5.6",
+        "off": {
+          "calls": 2,
+          "accepted": 2,
+          "measured": 2,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 14332,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.028664,
+          "pairInputCosts": [
+            0.028664
+          ],
+          "providers": [
+            "Claude Platform on AWS"
+          ],
+          "answeredBy": [
+            "anthropic/claude-sonnet-5.6"
+          ]
+        },
+        "on": {
+          "calls": 2,
+          "accepted": 2,
+          "measured": 2,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 14326,
+          "cachedTokens": 7159,
+          "cacheWriteTokens": 7159,
+          "totalInputCost": 0.0186294,
+          "pairInputCosts": [
+            0.0186294
+          ],
+          "providers": [
+            "Claude Platform on AWS"
+          ],
+          "answeredBy": [
+            "anthropic/claude-sonnet-5.6"
+          ]
+        },
+        "verdict": {
+          "change": -0.3500767513257047,
+          "meanChange": -0.3500767513257047,
+          "costlier": false
+        }
+      },
+      {
+        "model": "~anthropic/claude-sonnet-latest",
+        "off": {
+          "calls": 2,
+          "accepted": 2,
+          "measured": 2,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 14332,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.028664,
+          "pairInputCosts": [
+            0.028664
+          ],
+          "providers": [
+            "Claude Platform on AWS"
+          ],
+          "answeredBy": [
+            "anthropic/claude-sonnet-5.6"
+          ]
+        },
+        "on": {
+          "calls": 2,
+          "accepted": 2,
+          "measured": 2,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 14332,
+          "cachedTokens": 7162,
+          "cacheWriteTokens": 7162,
+          "totalInputCost": 0.0186372,
+          "pairInputCosts": [
+            0.0186372
+          ],
+          "providers": [
+            "Claude Platform on AWS"
+          ],
+          "answeredBy": [
+            "anthropic/claude-sonnet-5.6"
+          ]
+        },
+        "verdict": {
+          "change": -0.34980463298911524,
+          "meanChange": -0.34980463298911524,
+          "costlier": false
+        }
+      },
+      {
+        "model": "openai/gpt-6.1-terra",
+        "off": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 5,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 22683,
+          "cachedTokens": 9063,
+          "cacheWriteTokens": 13605,
+          "totalInputCost": 0.0174744,
+          "pairInputCosts": [
+            0.0058988999999999995,
+            0.005895
+          ],
+          "providers": [
+            "OpenAI"
+          ],
+          "answeredBy": [
+            "openai/gpt-6.1-terra"
+          ]
+        },
+        "on": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 27224,
+          "cachedTokens": 13603,
+          "cacheWriteTokens": 13603,
+          "totalInputCost": 0.0177019,
+          "pairInputCosts": [
+            0.005895,
+            0.0058976,
+            0.0059093
+          ],
+          "providers": [
+            "OpenAI"
+          ],
+          "answeredBy": [
+            "openai/gpt-6.1-terra"
+          ]
+        },
+        "verdict": {
+          "change": 0.00011022647300729105,
+          "meanChange": 0.0006246166803742792,
+          "costlier": false
+        }
+      },
+      {
+        "model": "google/gemini-3.8-flash",
+        "off": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 30164,
+          "cachedTokens": 2983,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.020609475,
+          "pairInputCosts": [
+            0.007539,
+            0.005520975,
+            0.0075495
+          ],
+          "providers": [
+            "Google"
+          ],
+          "answeredBy": [
+            "google/gemini-3.8-flash"
+          ]
+        },
+        "on": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 30180,
+          "cachedTokens": 2987,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.020618775000000002,
+          "pairInputCosts": [
+            0.005524275,
+            0.0075435,
+            0.007551
+          ],
+          "providers": [
+            "Google"
+          ],
+          "answeredBy": [
+            "google/gemini-3.8-flash"
+          ]
+        },
+        "verdict": {
+          "change": 0.0005968961400717454,
+          "meanChange": 0.00045124875815605314,
+          "costlier": false
+        }
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "off": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 28636,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.004532735,
+          "pairInputCosts": [
+            0.001836835,
+            0.00183568,
+            0.0008602200000000001
+          ],
+          "providers": [
+            "Wafer",
+            "DigitalOcean",
+            "CoreWeave"
+          ],
+          "answeredBy": [
+            "deepseek/deepseek-v4.1-flash"
+          ]
+        },
+        "on": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 28648,
+          "cachedTokens": 4736,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.003149428,
+          "pairInputCosts": [
+            0.000951768,
+            0.0008584199999999999,
+            0.00133924
+          ],
+          "providers": [
+            "Cohere",
+            "Wafer",
+            "CoreWeave",
+            "Alibaba"
+          ],
+          "answeredBy": [
+            "deepseek/deepseek-v4.1-flash"
+          ]
+        },
+        "verdict": "not comparable: several providers answered, each at its own price"
+      },
+      {
+        "model": "qwen/qwen3.8-flash",
+        "off": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 28672,
+          "cachedTokens": 12288,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.002654208,
+          "pairInputCosts": [
+            0.0008836359999999999,
+            0.000883936,
+            0.000886636
+          ],
+          "providers": [
+            "Alibaba"
+          ],
+          "answeredBy": [
+            "qwen/qwen3.8-flash"
+          ]
+        },
+        "on": {
+          "calls": 6,
+          "accepted": 6,
+          "measured": 6,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 28674,
+          "cachedTokens": 8192,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.003203372,
+          "pairInputCosts": [
+            0.0014334,
+            0.000883036,
+            0.0008869360000000001
+          ],
+          "providers": [
+            "Alibaba"
+          ],
+          "answeredBy": [
+            "qwen/qwen3.8-flash"
+          ]
+        },
+        "verdict": {
+          "change": 0.0033939108713754162,
+          "meanChange": 0.2069031515239197,
+          "costlier": true
+        }
+      },
+      {
+        "model": "openrouter/auto",
+        "off": {
+          "calls": 10,
+          "accepted": 10,
+          "measured": 10,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 46560,
+          "cachedTokens": 4608,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.0033035763599999998,
+          "pairInputCosts": [
+            0.00090573,
+            0.00062678,
+            0.00062818,
+            0.0008372,
+            0.00030568636
+          ],
+          "providers": [
+            "Cohere",
+            "Alchemy",
+            "Google",
+            "Meta",
+            "Makora",
+            "Together",
+            "Particle AI"
+          ],
+          "answeredBy": [
+            "deepseek/deepseek-v4.1-flash-1214",
+            "meta/muse-ember-1.1"
+          ]
+        },
+        "on": {
+          "calls": 10,
+          "accepted": 10,
+          "measured": 10,
+          "statuses": [
+            200
+          ],
+          "promptTokens": 45968,
+          "cachedTokens": 8936,
+          "cacheWriteTokens": 0,
+          "totalInputCost": 0.0030637769999999997,
+          "pairInputCosts": [
+            0.00062678,
+            0.000322676,
+            0.0009326849999999999,
+            0.000323936,
+            0.0008577
+          ],
+          "providers": [
+            "Meta",
+            "Google",
+            "Anyscale",
+            "Inworld",
+            "Cohere",
+            "Doubleword"
+          ],
+          "answeredBy": [
+            "meta/muse-ember-1.1",
+            "deepseek/deepseek-v4.1-flash-1214"
+          ]
+        },
+        "verdict": null
+      }
+    ],
+    "auto": {
+      "answered": 20,
+      "byClaude": 0,
+      "picks": {
+        "deepseek/deepseek-v4.1-flash-1214": 10,
+        "meta/muse-ember-1.1": 10
+      }
+    },
+    "sameSource": [
+      {
+        "source": "anthropic/claude-sonnet-5.6 via Claude Platform on AWS, call 1",
+        "off": [
+          2,
+          2
+        ],
+        "on": [
+          2.4997,
+          2.4997
+        ],
+        "change": 0.2498499999999999
+      },
+      {
+        "source": "openai/gpt-6.1-terra via OpenAI, call 1",
+        "off": [
+          1.2498,
+          1.2498,
+          1.2498
+        ],
+        "on": [
+          1.2498,
+          1.2498,
+          1.2498
+        ],
+        "change": 0
+      },
+      {
+        "source": "qwen/qwen3.8-flash via Alibaba, call 1",
+        "off": [
+          0.15,
+          0.15,
+          0.15
+        ],
+        "on": [
+          0.15,
+          0.15,
+          0.15
+        ],
+        "change": 0
+      },
+      {
+        "source": "google/gemini-3.8-flash via Google, call 1",
+        "off": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "on": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "change": 0
+      },
+      {
+        "source": "deepseek/deepseek-v4.1-flash via Wafer, call 1",
+        "off": [
+          0.19
+        ],
+        "on": [
+          0.05,
+          0.19
+        ],
+        "change": -0.368421052631579
+      },
+      {
+        "source": "deepseek/deepseek-v4.1-flash-1214 via Cohere, call 1",
+        "off": [
+          0.1
+        ],
+        "on": [
+          0.1
+        ],
+        "change": 0
+      },
+      {
+        "source": "meta/muse-ember-1.1 via Meta, call 1",
+        "off": [
+          0.07
+        ],
+        "on": [
+          0.07,
+          0.07
+        ],
+        "change": 0
+      },
+      {
+        "source": "anthropic/claude-sonnet-5.6 via Claude Platform on AWS, call 2",
+        "off": [
+          2,
+          2
+        ],
+        "on": [
+          0.1011,
+          0.1011
+        ],
+        "change": -0.94945
+      },
+      {
+        "source": "openai/gpt-6.1-terra via OpenAI, call 2",
+        "off": [
+          0.0506,
+          0.0506
+        ],
+        "on": [
+          0.0506,
+          0.0506,
+          0.0506
+        ],
+        "change": 0
+      },
+      {
+        "source": "qwen/qwen3.8-flash via Alibaba, call 2",
+        "off": [
+          0.0351,
+          0.0351,
+          0.0353
+        ],
+        "on": [
+          0.15,
+          0.035,
+          0.0353
+        ],
+        "change": 0.005698005698005604
+      },
+      {
+        "source": "meta/muse-ember-1.1 via Google, call 2",
+        "off": [
+          0.07
+        ],
+        "on": [
+          0.07,
+          0.0022
+        ],
+        "change": -0.4842857142857143
+      },
+      {
+        "source": "google/gemini-3.8-flash via Google, call 2",
+        "off": [
+          0.75,
+          0.3491,
+          0.75
+        ],
+        "on": [
+          0.3489,
+          0.75,
+          0.75
+        ],
+        "change": 0
+      },
+      {
+        "source": "meta/muse-ember-1.1 via Google, call 1",
+        "off": [
+          0.07
+        ],
+        "on": [
+          0.07
+        ],
+        "change": 0
+      },
+      {
+        "source": "meta/muse-ember-1.1 via Meta, call 2",
+        "off": [
+          0.07
+        ],
+        "on": [
+          0.0021
+        ],
+        "change": -0.97
+      }
+    ]
+  },
+  "summarizedAt": "2026-12-28T17:42:25.919Z",
+  "calls": [
+    {
+      "model": "anthropic/claude-sonnet-5.6",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.606Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479465-o99oxil0m5dwUAl9lXaO",
+      "finishReason": "length",
+      "firstTokenMs": 2394,
+      "usage": {
+        "prompt_tokens": 7163,
+        "completion_tokens": 32,
+        "total_tokens": 7195,
+        "cost": 0.0182255,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 7159,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0182255,
+          "upstream_inference_prompt_cost": 0.0179055,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0179055
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.604Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479465-cVNY87Ox7e1i4ncUyaqg",
+      "finishReason": "length",
+      "firstTokenMs": 2744,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.014652,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.014652,
+          "upstream_inference_prompt_cost": 0.014332,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.014332
+    },
+    {
+      "model": "~anthropic/claude-sonnet-latest",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.606Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479465-F4H0vXDFGeBL8txogCjF",
+      "finishReason": "length",
+      "firstTokenMs": 2641,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.018233,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 7162,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.018233,
+          "upstream_inference_prompt_cost": 0.017913,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.017913
+    },
+    {
+      "model": "~anthropic/claude-sonnet-latest",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.606Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479465-f02iqmBrBwe5p4q2J15m",
+      "finishReason": "length",
+      "firstTokenMs": 2990,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.014652,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.014652,
+          "upstream_inference_prompt_cost": 0.014332,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.014332
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.606Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479466-RkR8KSsg4MhQk9EYyO8l",
+      "finishReason": "length",
+      "firstTokenMs": 2715,
+      "usage": {
+        "prompt_tokens": 4536,
+        "completion_tokens": 32,
+        "total_tokens": 4568,
+        "cost": 0.00582925,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4533,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4533
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00582925,
+          "upstream_inference_prompt_cost": 0.00566925,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00566925
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.606Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479466-G3WnrARE0FpaWQhGr2NT",
+      "finishReason": "length",
+      "firstTokenMs": 3056,
+      "usage": {
+        "prompt_tokens": 4533,
+        "completion_tokens": 32,
+        "total_tokens": 4565,
+        "cost": 0.0058255,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4530,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4530
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0058255,
+          "upstream_inference_prompt_cost": 0.0056655,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0056655
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Cohere",
+      "generationId": "gen-1798479467-sH4iIqjLFb8BrX2TfJpG",
+      "finishReason": "length",
+      "firstTokenMs": 3795,
+      "usage": {
+        "prompt_tokens": 4772,
+        "completion_tokens": 32,
+        "total_tokens": 4804,
+        "cost": 0.00095166,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00095166,
+          "upstream_inference_prompt_cost": 0.00093054,
+          "upstream_inference_completions_cost": 0.00002112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00093054
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479467-07x3qaMDbivaUDzBCqOA",
+      "finishReason": "length",
+      "firstTokenMs": 4219,
+      "usage": {
+        "prompt_tokens": 4775,
+        "completion_tokens": 32,
+        "total_tokens": 4807,
+        "cost": 0.00073129,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073129,
+          "upstream_inference_prompt_cost": 0.00071625,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00071625
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479466-YRClA9Ny9ewOaNh5dgL9",
+      "finishReason": "length",
+      "firstTokenMs": 4038,
+      "usage": {
+        "prompt_tokens": 5026,
+        "completion_tokens": 29,
+        "total_tokens": 5055,
+        "cost": 0.00387825,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00387825,
+          "upstream_inference_prompt_cost": 0.0037695,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0037695
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Wafer",
+      "generationId": "gen-1798479467-1ajGiXWqKPk0R1Z4N9tb",
+      "finishReason": "length",
+      "firstTokenMs": 4174,
+      "usage": {
+        "prompt_tokens": 4771,
+        "completion_tokens": 32,
+        "total_tokens": 4803,
+        "cost": 0.00092729,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00092729,
+          "upstream_inference_prompt_cost": 0.00090649,
+          "upstream_inference_completions_cost": 0.0000208
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00090649
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 0,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.608Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Cohere",
+      "generationId": "gen-1798479467-T8pEW4ph5qt3Dq77zPzP",
+      "finishReason": "length",
+      "firstTokenMs": 4501,
+      "usage": {
+        "prompt_tokens": 4767,
+        "completion_tokens": 32,
+        "total_tokens": 4799,
+        "cost": 0.0004887,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0004887,
+          "upstream_inference_prompt_cost": 0.0004767,
+          "upstream_inference_completions_cost": 0.000012
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 17,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0004767
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.608Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "generationId": "gen-1798479467-0VLK2JScFxkgJuwpjpSA",
+      "finishReason": "length",
+      "firstTokenMs": 5132,
+      "usage": {
+        "prompt_tokens": 4478,
+        "completion_tokens": 32,
+        "total_tokens": 4510,
+        "cost": 0.00032466,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032466,
+          "upstream_inference_prompt_cost": 0.00031346,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031346
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479467-QR6lxHVLSxS5W4A5un0R",
+      "finishReason": "length",
+      "firstTokenMs": 5082,
+      "usage": {
+        "prompt_tokens": 5027,
+        "completion_tokens": 28,
+        "total_tokens": 5055,
+        "cost": 0.00387525,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00387525,
+          "upstream_inference_prompt_cost": 0.00377025,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00377025
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:44.607Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479467-5O5WdM14AW5gHaPUHU2h",
+      "finishReason": "length",
+      "firstTokenMs": 5132,
+      "usage": {
+        "prompt_tokens": 4778,
+        "completion_tokens": 32,
+        "total_tokens": 4810,
+        "cost": 0.00073174,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073174,
+          "upstream_inference_prompt_cost": 0.0007167,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007167
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.271Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479471-55GLRosLq5uY7GoTJWBm",
+      "finishReason": "length",
+      "firstTokenMs": 1572,
+      "usage": {
+        "prompt_tokens": 7163,
+        "completion_tokens": 32,
+        "total_tokens": 7195,
+        "cost": 0.0010439,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 7159,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0010439,
+          "upstream_inference_prompt_cost": 0.0007239,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007239
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.360Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479471-fugTnZiLLdfU39ErtczA",
+      "finishReason": "length",
+      "firstTokenMs": 1605,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.014652,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.014652,
+          "upstream_inference_prompt_cost": 0.014332,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.014332
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:52.517Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Cohere",
+      "generationId": "gen-1798479472-sCinRTvimgixToMitFQ8",
+      "finishReason": "length",
+      "firstTokenMs": 798,
+      "usage": {
+        "prompt_tokens": 4772,
+        "completion_tokens": 32,
+        "total_tokens": 4804,
+        "cost": 0.000042348,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4736,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000042348,
+          "upstream_inference_prompt_cost": 0.000021228,
+          "upstream_inference_completions_cost": 0.00002112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000021228
+    },
+    {
+      "model": "~anthropic/claude-sonnet-latest",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.474Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479471-gSV59EggmmGgMfvsE7yz",
+      "finishReason": "length",
+      "firstTokenMs": 1660,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.0010442,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 7162,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0010442,
+          "upstream_inference_prompt_cost": 0.0007242,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007242
+    },
+    {
+      "model": "~anthropic/claude-sonnet-latest",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.622Z",
+      "status": 200,
+      "answeredBy": "anthropic/claude-sonnet-5.6",
+      "provider": "Claude Platform on AWS",
+      "generationId": "gen-1798479471-Oq5TZGvvG3Mr31bmrhCe",
+      "finishReason": "length",
+      "firstTokenMs": 1900,
+      "usage": {
+        "prompt_tokens": 7166,
+        "completion_tokens": 32,
+        "total_tokens": 7198,
+        "cost": 0.014652,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.014652,
+          "upstream_inference_prompt_cost": 0.014332,
+          "upstream_inference_completions_cost": 0.00032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 11,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.014332
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.824Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479471-cckkpbf2FvtuO4YzL0bp",
+      "finishReason": "length",
+      "firstTokenMs": 1355,
+      "usage": {
+        "prompt_tokens": 4536,
+        "completion_tokens": 32,
+        "total_tokens": 4568,
+        "cost": 0.00038965,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4533,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00038965,
+          "upstream_inference_prompt_cost": 0.00022965,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00022965
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:52.898Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479472-325VPSdqL3piTeEQiLzr",
+      "finishReason": "length",
+      "firstTokenMs": 789,
+      "usage": {
+        "prompt_tokens": 4775,
+        "completion_tokens": 32,
+        "total_tokens": 4807,
+        "cost": 0.000182426,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000182426,
+          "upstream_inference_prompt_cost": 0.000167386,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000167386
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:51.975Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479472-rW21uKf63mdRWAfcMh2Y",
+      "finishReason": "length",
+      "firstTokenMs": 1584,
+      "usage": {
+        "prompt_tokens": 4533,
+        "completion_tokens": 32,
+        "total_tokens": 4565,
+        "cost": 0.0003895,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4530,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0003895,
+          "upstream_inference_prompt_cost": 0.0002295,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0002295
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:53.366Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Alchemy",
+      "generationId": "gen-1798479473-UB1dfRCSnNGSMEd73k5N",
+      "finishReason": "length",
+      "firstTokenMs": 1537,
+      "usage": {
+        "prompt_tokens": 4767,
+        "completion_tokens": 32,
+        "total_tokens": 4799,
+        "cost": 0.00044055,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044055,
+          "upstream_inference_prompt_cost": 0.00042903,
+          "upstream_inference_completions_cost": 0.00001152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00042903
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:53.747Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Google",
+      "generationId": "gen-1798479473-njvuuJiHgPVL5g3xhmW6",
+      "finishReason": "length",
+      "firstTokenMs": 1349,
+      "usage": {
+        "prompt_tokens": 4476,
+        "completion_tokens": 32,
+        "total_tokens": 4508,
+        "cost": 0.00032452,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032452,
+          "upstream_inference_prompt_cost": 0.00031332,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031332
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:53.147Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "DigitalOcean",
+      "generationId": "gen-1798479473-njpnvD1rpmw7AnFzTNFP",
+      "finishReason": "length",
+      "firstTokenMs": 1927,
+      "usage": {
+        "prompt_tokens": 4771,
+        "completion_tokens": 32,
+        "total_tokens": 4803,
+        "cost": 0.000955305,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000955305,
+          "upstream_inference_prompt_cost": 0.000930345,
+          "upstream_inference_completions_cost": 0.00002496
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000930345
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:54.474Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479474-dzmRNcILtUCYWQD7yfsn",
+      "finishReason": "length",
+      "firstTokenMs": 954,
+      "usage": {
+        "prompt_tokens": 4778,
+        "completion_tokens": 32,
+        "total_tokens": 4810,
+        "cost": 0.00073174,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073174,
+          "upstream_inference_prompt_cost": 0.0007167,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007167
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 0,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:52.924Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479473-LrI6vFmGG31VUnb2Pqf9",
+      "finishReason": "length",
+      "firstTokenMs": 2532,
+      "usage": {
+        "prompt_tokens": 5026,
+        "completion_tokens": 28,
+        "total_tokens": 5054,
+        "cost": 0.0038745,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038745,
+          "upstream_inference_prompt_cost": 0.0037695,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0037695
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 1,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:54.136Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479474-DJXCP6EoT6HNWa3QzV6X",
+      "finishReason": "stop",
+      "firstTokenMs": 1383,
+      "usage": {
+        "prompt_tokens": 4535,
+        "completion_tokens": 24,
+        "total_tokens": 4559,
+        "cost": 0.005788,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4532,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4532
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.005788,
+          "upstream_inference_prompt_cost": 0.005668,
+          "upstream_inference_completions_cost": 0.00012
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.005668
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.217Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Wafer",
+      "generationId": "gen-1798479475-q4zu0e4RQi8Z96nt4DcQ",
+      "finishReason": "length",
+      "firstTokenMs": 598,
+      "usage": {
+        "prompt_tokens": 4769,
+        "completion_tokens": 32,
+        "total_tokens": 4801,
+        "cost": 0.00024613,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00024613,
+          "upstream_inference_prompt_cost": 0.00023845,
+          "upstream_inference_completions_cost": 0.00000768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 21,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00023845
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 0,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:53.904Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479474-r4dBAD1mHEgKhW1zaAI3",
+      "finishReason": "length",
+      "firstTokenMs": 2431,
+      "usage": {
+        "prompt_tokens": 5027,
+        "completion_tokens": 29,
+        "total_tokens": 5056,
+        "cost": 0.001862775,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2987,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001862775,
+          "upstream_inference_prompt_cost": 0.001754025,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.001754025
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 1,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.099Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Google",
+      "generationId": "gen-1798479475-IDmasSnDoCcqi73p3kdR",
+      "finishReason": "length",
+      "firstTokenMs": 1488,
+      "usage": {
+        "prompt_tokens": 4476,
+        "completion_tokens": 32,
+        "total_tokens": 4508,
+        "cost": 0.00032452,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032452,
+          "upstream_inference_prompt_cost": 0.00031332,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031332
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 1,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:54.137Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479474-DZcfzIgNDc6trjcd93ox",
+      "finishReason": "length",
+      "firstTokenMs": 2256,
+      "usage": {
+        "prompt_tokens": 4533,
+        "completion_tokens": 32,
+        "total_tokens": 4565,
+        "cost": 0.0058255,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4530,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4530
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0058255,
+          "upstream_inference_prompt_cost": 0.0056655,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 23,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0056655
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.218Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "DigitalOcean",
+      "generationId": "gen-1798479475-uyIYyyELF8WDhscb7tsD",
+      "finishReason": "length",
+      "firstTokenMs": 2087,
+      "usage": {
+        "prompt_tokens": 4768,
+        "completion_tokens": 32,
+        "total_tokens": 4800,
+        "cost": 0.00095472,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00095472,
+          "upstream_inference_prompt_cost": 0.00092976,
+          "upstream_inference_completions_cost": 0.00002496
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00092976
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 1,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.098Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "generationId": "gen-1798479475-tvJf4E3vNZDe3KGIrA8m",
+      "finishReason": "length",
+      "firstTokenMs": 3498,
+      "usage": {
+        "prompt_tokens": 4475,
+        "completion_tokens": 32,
+        "total_tokens": 4507,
+        "cost": 0.00032445,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032445,
+          "upstream_inference_prompt_cost": 0.00031325,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031325
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.664Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479479-AeO1lItMATMgL8RreyZs",
+      "finishReason": "length",
+      "firstTokenMs": 4816,
+      "usage": {
+        "prompt_tokens": 4776,
+        "completion_tokens": 32,
+        "total_tokens": 4808,
+        "cost": 0.00073144,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073144,
+          "upstream_inference_prompt_cost": 0.0007164,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007164
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:55.663Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479479-Z3zc0kLTguZsYZUMcpVn",
+      "finishReason": "length",
+      "firstTokenMs": 4832,
+      "usage": {
+        "prompt_tokens": 4773,
+        "completion_tokens": 32,
+        "total_tokens": 4805,
+        "cost": 0.00073099,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073099,
+          "upstream_inference_prompt_cost": 0.00071595,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00071595
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:00.163Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "CoreWeave",
+      "generationId": "gen-1798479480-zprGv3E9btbeIiAjfEje",
+      "finishReason": "length",
+      "firstTokenMs": 694,
+      "usage": {
+        "prompt_tokens": 4769,
+        "completion_tokens": 32,
+        "total_tokens": 4801,
+        "cost": 0.00063885,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00063885,
+          "upstream_inference_prompt_cost": 0.00061997,
+          "upstream_inference_completions_cost": 0.00001888
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00061997
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 1,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:59.728Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479479-FNgYrWpzXl2XuRXVaqIg",
+      "finishReason": "stop",
+      "firstTokenMs": 1340,
+      "usage": {
+        "prompt_tokens": 4535,
+        "completion_tokens": 24,
+        "total_tokens": 4559,
+        "cost": 0.0003496,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4532,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0003496,
+          "upstream_inference_prompt_cost": 0.0002296,
+          "upstream_inference_completions_cost": 0.00012
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0002296
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:56.392Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479479-hbppKWdi2D6leuMQX5hh",
+      "finishReason": "length",
+      "firstTokenMs": 5549,
+      "usage": {
+        "prompt_tokens": 5023,
+        "completion_tokens": 29,
+        "total_tokens": 5052,
+        "cost": 0.003876,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.003876,
+          "upstream_inference_prompt_cost": 0.00376725,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00376725
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:37:56.391Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479479-CmymEpuFAETVaiizBUeX",
+      "finishReason": "length",
+      "firstTokenMs": 5748,
+      "usage": {
+        "prompt_tokens": 5029,
+        "completion_tokens": 29,
+        "total_tokens": 5058,
+        "cost": 0.0038805,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038805,
+          "upstream_inference_prompt_cost": 0.00377175,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00377175
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 1,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:00.594Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "generationId": "gen-1798479480-zvY44z7dyxn2MK8pCs69",
+      "finishReason": "length",
+      "firstTokenMs": 1670,
+      "usage": {
+        "prompt_tokens": 4478,
+        "completion_tokens": 32,
+        "total_tokens": 4510,
+        "cost": 0.00032466,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032466,
+          "upstream_inference_prompt_cost": 0.00031346,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031346
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:01.446Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Wafer",
+      "generationId": "gen-1798479481-DJ7rcG6WflZyOhYqCjSt",
+      "finishReason": "length",
+      "firstTokenMs": 628,
+      "usage": {
+        "prompt_tokens": 4768,
+        "completion_tokens": 32,
+        "total_tokens": 4800,
+        "cost": 0.00092672,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00092672,
+          "upstream_inference_prompt_cost": 0.00090592,
+          "upstream_inference_completions_cost": 0.0000208
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00090592
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 1,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:01.435Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479481-ntBQIQwl0B66x0QMNZT3",
+      "finishReason": "length",
+      "firstTokenMs": 1593,
+      "usage": {
+        "prompt_tokens": 4533,
+        "completion_tokens": 32,
+        "total_tokens": 4565,
+        "cost": 0.0003895,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4530,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0003895,
+          "upstream_inference_prompt_cost": 0.0002295,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 19,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0002295
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:02.363Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "CoreWeave",
+      "generationId": "gen-1798479482-2tiEHbr0iJbGieE1TuyN",
+      "finishReason": "length",
+      "firstTokenMs": 709,
+      "usage": {
+        "prompt_tokens": 4779,
+        "completion_tokens": 32,
+        "total_tokens": 4811,
+        "cost": 0.00064015,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00064015,
+          "upstream_inference_prompt_cost": 0.00062127,
+          "upstream_inference_completions_cost": 0.00001888
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00062127
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:02.364Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Wafer",
+      "generationId": "gen-1798479482-E3nkcN0D87t03DSDuYpf",
+      "finishReason": "length",
+      "firstTokenMs": 718,
+      "usage": {
+        "prompt_tokens": 4783,
+        "completion_tokens": 32,
+        "total_tokens": 4815,
+        "cost": 0.00092957,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00092957,
+          "upstream_inference_prompt_cost": 0.00090877,
+          "upstream_inference_completions_cost": 0.0000208
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00090877
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 1,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:02.602Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "generationId": "gen-1798479482-PMtjMPDPzpJiD5k4Y8W4",
+      "finishReason": "length",
+      "firstTokenMs": 1733,
+      "usage": {
+        "prompt_tokens": 4475,
+        "completion_tokens": 32,
+        "total_tokens": 4507,
+        "cost": 0.000020626,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4468,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000020626,
+          "upstream_inference_prompt_cost": 0.000009426,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000009426
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 2,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:03.098Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479483-N5eHGSTabrdFWnOtYPMp",
+      "finishReason": "length",
+      "firstTokenMs": 2379,
+      "usage": {
+        "prompt_tokens": 4544,
+        "completion_tokens": 32,
+        "total_tokens": 4576,
+        "cost": 0.00583925,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4541,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4541
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00583925,
+          "upstream_inference_prompt_cost": 0.00567925,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00567925
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:04.777Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479485-MJslgHYwOKhUS82nnT5T",
+      "finishReason": "length",
+      "firstTokenMs": 1059,
+      "usage": {
+        "prompt_tokens": 4773,
+        "completion_tokens": 32,
+        "total_tokens": 4805,
+        "cost": 0.000182126,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000182126,
+          "upstream_inference_prompt_cost": 0.000167086,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000167086
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 2,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:03.098Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479483-odxvhQ0p7rCPKmSUCuIH",
+      "finishReason": "length",
+      "firstTokenMs": 3132,
+      "usage": {
+        "prompt_tokens": 4545,
+        "completion_tokens": 32,
+        "total_tokens": 4577,
+        "cost": 0.0058405,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4542,
+          "audio_tokens": 0,
+          "video_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4542
+          }
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0058405,
+          "upstream_inference_prompt_cost": 0.0056805,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0056805
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 2,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:04.379Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Anyscale",
+      "generationId": "gen-1798479484-zPjUATEgEsC7dSdDdImV",
+      "finishReason": "length",
+      "firstTokenMs": 1853,
+      "usage": {
+        "prompt_tokens": 4783,
+        "completion_tokens": 32,
+        "total_tokens": 4815,
+        "cost": 0.00044199,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044199,
+          "upstream_inference_prompt_cost": 0.00043047,
+          "upstream_inference_completions_cost": 0.00001152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00043047
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:04.766Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479485-jVgJ8Buy4u1fBLFTYuSP",
+      "finishReason": "length",
+      "firstTokenMs": 1461,
+      "usage": {
+        "prompt_tokens": 4776,
+        "completion_tokens": 32,
+        "total_tokens": 4808,
+        "cost": 0.000182576,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000182576,
+          "upstream_inference_prompt_cost": 0.000167536,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000167536
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 2,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:04.378Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "generationId": "gen-1798479484-kTUz0xbueIX5vwVMOD5c",
+      "finishReason": "length",
+      "firstTokenMs": 2566,
+      "usage": {
+        "prompt_tokens": 4488,
+        "completion_tokens": 32,
+        "total_tokens": 4520,
+        "cost": 0.00032536,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032536,
+          "upstream_inference_prompt_cost": 0.00031416,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031416
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:07.502Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479488-IFfxFcJhZj8NMPSpPCs9",
+      "finishReason": "length",
+      "firstTokenMs": 1077,
+      "usage": {
+        "prompt_tokens": 4783,
+        "completion_tokens": 32,
+        "total_tokens": 4815,
+        "cost": 0.00044199,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00044199,
+          "upstream_inference_prompt_cost": 0.00043047,
+          "upstream_inference_completions_cost": 0.00001152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00043047
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:06.448Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479487-4DORSTPe6Q8XdgURx7gU",
+      "finishReason": "length",
+      "firstTokenMs": 2235,
+      "usage": {
+        "prompt_tokens": 4785,
+        "completion_tokens": 32,
+        "total_tokens": 4817,
+        "cost": 0.00073279,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073279,
+          "upstream_inference_prompt_cost": 0.00071775,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00071775
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:06.449Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479487-rGYLGPC4g0f8MwnVGdEj",
+      "finishReason": "length",
+      "firstTokenMs": 2250,
+      "usage": {
+        "prompt_tokens": 4786,
+        "completion_tokens": 32,
+        "total_tokens": 4818,
+        "cost": 0.00073294,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00073294,
+          "upstream_inference_prompt_cost": 0.0007179,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0007179
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:07.247Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash",
+      "provider": "Wafer",
+      "generationId": "gen-1798479488-TXrOd7quWoalCddYKokm",
+      "finishReason": "length",
+      "firstTokenMs": 1367,
+      "usage": {
+        "prompt_tokens": 4779,
+        "completion_tokens": 32,
+        "total_tokens": 4811,
+        "cost": 0.00024663,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00024663,
+          "upstream_inference_prompt_cost": 0.00023895,
+          "upstream_inference_completions_cost": 0.00000768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00023895
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 1,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:06.193Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479487-EJN1zkcuZcAJHQqmbhsT",
+      "finishReason": "length",
+      "firstTokenMs": 4121,
+      "usage": {
+        "prompt_tokens": 5029,
+        "completion_tokens": 29,
+        "total_tokens": 5058,
+        "cost": 0.0038805,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038805,
+          "upstream_inference_prompt_cost": 0.00377175,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00377175
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 1,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:06.168Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479487-etIZRHqtrXrzKBwaBpXf",
+      "finishReason": "length",
+      "firstTokenMs": 4150,
+      "usage": {
+        "prompt_tokens": 5023,
+        "completion_tokens": 29,
+        "total_tokens": 5052,
+        "cost": 0.001862475,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2983,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001862475,
+          "upstream_inference_prompt_cost": 0.001753725,
+          "upstream_inference_completions_cost": 0.00010875
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 29,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.001753725
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 2,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:10.273Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Inworld",
+      "generationId": "gen-1798479490-JN4R65fBIpBoqOh1tR8x",
+      "finishReason": "length",
+      "firstTokenMs": 1604,
+      "usage": {
+        "prompt_tokens": 4783,
+        "completion_tokens": 32,
+        "total_tokens": 4815,
+        "cost": 0.000515655,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000515655,
+          "upstream_inference_prompt_cost": 0.000502215,
+          "upstream_inference_completions_cost": 0.00001344
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000502215
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:10.319Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479491-VaeVuEVRXCGKonRNRxhN",
+      "finishReason": "length",
+      "firstTokenMs": 2599,
+      "usage": {
+        "prompt_tokens": 5034,
+        "completion_tokens": 28,
+        "total_tokens": 5062,
+        "cost": 0.0038805,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038805,
+          "upstream_inference_prompt_cost": 0.0037755,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0037755
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 2,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:09.526Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479489-QYBpCzxSDDGhrVk93f97",
+      "finishReason": "length",
+      "firstTokenMs": 2620,
+      "usage": {
+        "prompt_tokens": 4544,
+        "completion_tokens": 32,
+        "total_tokens": 4576,
+        "cost": 0.00039005,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4541,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00039005,
+          "upstream_inference_prompt_cost": 0.00023005,
+          "upstream_inference_completions_cost": 0.00016
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00023005
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 2,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:10.965Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Google",
+      "generationId": "gen-1798479491-00Jlj6cQ5nPTy5PQifcz",
+      "finishReason": "length",
+      "firstTokenMs": 2109,
+      "usage": {
+        "prompt_tokens": 4486,
+        "completion_tokens": 32,
+        "total_tokens": 4518,
+        "cost": 0.00032522,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032522,
+          "upstream_inference_prompt_cost": 0.00031402,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031402
+    },
+    {
+      "model": "openai/gpt-6.1-terra",
+      "run": 2,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:10.232Z",
+      "status": 200,
+      "answeredBy": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "generationId": "gen-1798479490-ifgRW2p0mO9MQZLGu1xU",
+      "finishReason": "length",
+      "firstTokenMs": 2200,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 105,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:10.319Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479491-XbS8a6g2T5MuCffsfxcP",
+      "finishReason": "length",
+      "firstTokenMs": 2917,
+      "usage": {
+        "prompt_tokens": 5033,
+        "completion_tokens": 28,
+        "total_tokens": 5061,
+        "cost": 0.00387975,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00387975,
+          "upstream_inference_prompt_cost": 0.00377475,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00377475
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:13.032Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479493-07RwgRBCKfbmtRpO8h5g",
+      "finishReason": "length",
+      "firstTokenMs": 927,
+      "usage": {
+        "prompt_tokens": 4785,
+        "completion_tokens": 32,
+        "total_tokens": 4817,
+        "cost": 0.000183926,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000183926,
+          "upstream_inference_prompt_cost": 0.000168886,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000168886
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:13.040Z",
+      "status": 200,
+      "answeredBy": "qwen/qwen3.8-flash",
+      "provider": "Alibaba",
+      "generationId": "gen-1798479493-54p5zZ5oOCkfmWRFLyr2",
+      "finishReason": "length",
+      "firstTokenMs": 1228,
+      "usage": {
+        "prompt_tokens": 4786,
+        "completion_tokens": 32,
+        "total_tokens": 4818,
+        "cost": 0.000184076,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000184076,
+          "upstream_inference_prompt_cost": 0.000169036,
+          "upstream_inference_completions_cost": 0.00001504
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000169036
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 3,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:13.075Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Google",
+      "generationId": "gen-1798479493-iS2x3W5HErnacxxkTgyb",
+      "finishReason": "length",
+      "firstTokenMs": 1740,
+      "usage": {
+        "prompt_tokens": 4484,
+        "completion_tokens": 32,
+        "total_tokens": 4516,
+        "cost": 0.00032508,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00032508,
+          "upstream_inference_prompt_cost": 0.00031388,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00031388
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 3,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:13.076Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Makora",
+      "generationId": "gen-1798479493-BSXJiXPBDL5gdfQYH3qq",
+      "finishReason": "length",
+      "firstTokenMs": 1499,
+      "usage": {
+        "prompt_tokens": 4784,
+        "completion_tokens": 32,
+        "total_tokens": 4816,
+        "cost": 0.0004912,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0004912,
+          "upstream_inference_prompt_cost": 0.0004784,
+          "upstream_inference_completions_cost": 0.0000128
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0004784
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 2,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:16.963Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479497-28O8tyKRn9vTI9BhzC2d",
+      "finishReason": "length",
+      "firstTokenMs": 2100,
+      "usage": {
+        "prompt_tokens": 5034,
+        "completion_tokens": 28,
+        "total_tokens": 5062,
+        "cost": 0.0038805,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0038805,
+          "upstream_inference_prompt_cost": 0.0037755,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0037755
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "run": 2,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:17.279Z",
+      "status": 200,
+      "answeredBy": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "generationId": "gen-1798479497-PDuBvHeSw0UsgZnOL8ro",
+      "finishReason": "length",
+      "firstTokenMs": 2082,
+      "usage": {
+        "prompt_tokens": 5033,
+        "completion_tokens": 28,
+        "total_tokens": 5061,
+        "cost": 0.00387975,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00387975,
+          "upstream_inference_prompt_cost": 0.00377475,
+          "upstream_inference_completions_cost": 0.000105
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 27,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00377475
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 3,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:18.899Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Together",
+      "generationId": "gen-1798479499-S6MT5z6Bvhcjm4Uh2Gqk",
+      "finishReason": "length",
+      "firstTokenMs": 1185,
+      "usage": {
+        "prompt_tokens": 4784,
+        "completion_tokens": 32,
+        "total_tokens": 4816,
+        "cost": 0.0003684,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0003684,
+          "upstream_inference_prompt_cost": 0.0003588,
+          "upstream_inference_completions_cost": 0.0000096
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0003588
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 3,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:18.820Z",
+      "status": 200,
+      "answeredBy": "meta/muse-ember-1.1",
+      "provider": "Google",
+      "generationId": "gen-1798479498-ZSnpcZiucp0lIMfOSNlS",
+      "finishReason": "length",
+      "firstTokenMs": 1541,
+      "usage": {
+        "prompt_tokens": 4484,
+        "completion_tokens": 32,
+        "total_tokens": 4516,
+        "cost": 0.000021256,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4468,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000021256,
+          "upstream_inference_prompt_cost": 0.000010056,
+          "upstream_inference_completions_cost": 0.0000112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.000010056
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 4,
+      "arm": "off",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:20.382Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "generationId": "gen-1798479500-4vLnsnVVea4DnQbwGsbK",
+      "finishReason": "length",
+      "firstTokenMs": 1050,
+      "usage": {
+        "prompt_tokens": 4765,
+        "completion_tokens": 32,
+        "total_tokens": 4797,
+        "cost": 0.0002883875,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0002883875,
+          "upstream_inference_prompt_cost": 0.0002739875,
+          "upstream_inference_completions_cost": 0.0000144
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0002739875
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 4,
+      "arm": "on",
+      "position": 1,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:20.382Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Cohere",
+      "generationId": "gen-1798479500-vDbdGhzh4IWJmNjbhDHU",
+      "finishReason": "length",
+      "firstTokenMs": 1224,
+      "usage": {
+        "prompt_tokens": 4765,
+        "completion_tokens": 32,
+        "total_tokens": 4797,
+        "cost": 0.0004885,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0004885,
+          "upstream_inference_prompt_cost": 0.0004765,
+          "upstream_inference_completions_cost": 0.000012
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0004765
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 4,
+      "arm": "off",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:25.601Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Particle AI",
+      "generationId": "gen-1798479505-sSNlnaXLbfjVZuX0QdIc",
+      "finishReason": "length",
+      "firstTokenMs": 1225,
+      "usage": {
+        "prompt_tokens": 4765,
+        "completion_tokens": 32,
+        "total_tokens": 4797,
+        "cost": 0.00004609886,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 4608,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00004609886,
+          "upstream_inference_prompt_cost": 0.00003169886,
+          "upstream_inference_completions_cost": 0.0000144
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.00003169886
+    },
+    {
+      "model": "openrouter/auto",
+      "run": 4,
+      "arm": "on",
+      "position": 2,
+      "attempt": 1,
+      "final": true,
+      "at": "2026-12-28T17:38:25.723Z",
+      "status": 200,
+      "answeredBy": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "Doubleword",
+      "generationId": "gen-1798479505-neR6nA5B1adLUsTBxVQX",
+      "finishReason": "length",
+      "firstTokenMs": 3012,
+      "usage": {
+        "prompt_tokens": 4765,
+        "completion_tokens": 32,
+        "total_tokens": 4797,
+        "cost": 0.00039336,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00039336,
+          "upstream_inference_prompt_cost": 0.0003812,
+          "upstream_inference_completions_cost": 0.00001216
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 32,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "error": null,
+      "inputCost": 0.0003812
+    }
+  ]
+}

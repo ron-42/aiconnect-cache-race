@@ -1,0 +1,70 @@
+New tests on unpatched main d7b0f1ef61cf7f040953a896c53c20bd8f30a435, 2026-12-28T20:19:58Z, Node v26.15.1
+✔ the proof of work finds the number, and finds none past maxNumber (11.204833ms)
+✔ a browser that says a program drives it is read as automated (0.1635ms)
+✔ the free answers solve the proof once, answer with the pass and the fingerprint, and follow the count (25.95575ms)
+✔ the last answer ends the free answers, and a page opened later knows it without asking (5.952416ms)
+✔ a refusal of the gateway ends the free answers with its code until its retry-after (0.73425ms)
+✔ a pass the gateway no longer takes is replaced once (11.306375ms)
+✔ the gateway codes of the free answers read as the free failures (0.062292ms)
+✔ the free answers answer the page only without a wallet or an account (0.064417ms)
+✔ a question stopped during the proof of work leaves the free answers for the next one (5.869625ms)
+✔ two questions asked at once both read the refusal of the pass they share (0.28575ms)
+✔ a question whose tools take three steps sends the step that writes its answer with the same pass once the count reached 0, and a new question then gets the refusal without asking the gateway (6.405916ms)
+✔ a gateway that refuses every call made with none left, as plan.tensorpass.app did until 21 December 2026, refuses the step after the third, and the page asks for no new proof (5.681208ms)
+✔ OpenRouter's sign in carries the callback and the challenge, and its code becomes a key (11.167583ms)
+✔ an OpenRouter code it refuses fails the exchange with its message (0.285ms)
+✔ an OpenRouter key's page is named by the SHA-256 of the key, which its sign out leaves active (2.834041ms)
+✔ an OpenRouter model reads what OpenRouter's catalog lists as its input modalities (0.37475ms)
+✔ a model OpenRouter's catalog does not list leaves what it reads unknown (0.121833ms)
+✖ an OpenRouter chat on a Claude model asks Claude to cache the conversation (3.144875ms)
+✔ an OpenRouter chat on the Auto Router or another provider's model sends no cache field (0.68575ms)
+✔ TensorPass's sign in names the site key and trades the code with its verifier and address (0.347792ms)
+✔ a renewal the gateway limits keeps the credential and says the account is limited (0.515959ms)
+✔ a renewal the page cannot send keeps the credential and says the gateway could not be reached (0.15ms)
+✔ a TensorPass token near its end is renewed before the chat, which asks for the plan's level (0.418334ms)
+✔ a refresh token the gateway refuses signs the visitor out, and sign out revokes the refresh token (0.282167ms)
+✔ a refresh token another tab spent while the renewal was on its way keeps the visitor signed in (0.244791ms)
+✔ a refused refresh token that is still the one stored signs the visitor out of it (0.168ms)
+✔ a renewal that lands after a sign in in another tab keeps the newer credential (0.201125ms)
+✔ a renewal the gateway never answers ends at its limit, and another tab then renews (21.623209ms)
+✔ a renewal whose answer stops in its middle keeps the credential at its limit (21.576042ms)
+✔ Stop ends a question while its token's renewal waits for the gateway, which saves it later (2.95625ms)
+✔ Stop ends a question while the renewal after a refused token waits, and lets go of the refusal (1.630917ms)
+✔ a TensorPass account without a plan reads the plans and the billing page with its web token (0.411167ms)
+✔ a plan call or a code exchange the page cannot send says the gateway could not be reached (0.112333ms)
+✔ a code exchange the page stopped keeps its abort (0.062791ms)
+✔ a plan reply with no status or no list of plans fails with provider_down (0.180375ms)
+✔ a plan reply whose body is not a JSON object fails with a wallet error (0.261333ms)
+✔ a developer's devId goes with the sign in and in a header on every call to the gateway (0.305958ms)
+✔ a second chat whose 401 came from an earlier token reuses the renewed token (0.414667ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 37
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 652.8155
+
+✖ failing tests:
+
+test at packages/core/src/webAccounts/accounts.test.ts:101:1
+✖ an OpenRouter chat on a Claude model asks Claude to cache the conversation (3.144875ms)
+  AssertionError [ERR_ASSERTION]: anthropic/claude-sonnet-5.6
+  + actual - expected
+  
+  + undefined
+  - {
+  -   type: 'ephemeral'
+  - }
+  
+      at TestContext.<anonymous> (file:///Users/ronak/projects/tensorpass/aiconnect/packages/core/src/webAccounts/accounts.test.ts:105:12)
+      at async Test.run (node:internal/test_runner/test:1453:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: { type: 'ephemeral' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

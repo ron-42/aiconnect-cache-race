@@ -1,0 +1,20 @@
+{
+  "name": "aiconnect-cache-race",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "probe:estimate": "node scripts/probe.mjs --estimate",
+    "probe": "node --env-file=.env scripts/probe.mjs",
+    "measure:estimate": "node scripts/measure.mjs --estimate",
+    "measure": "node --env-file=.env scripts/measure.mjs",
+    "wallet-check": "node scripts/wallet-check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
