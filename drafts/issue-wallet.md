@@ -4,11 +4,11 @@ AI Wallet reports no cached tokens on a Claude API key account, so a longer chat
 
 # What you are trying to do
 
-I ran a 3-question chat through AI Wallet on my Claude API key account. Each model call sends the whole conversation again, and the visitor's key pays for it. The wallet reported 0 cached tokens in every call.
+I ran a 3-question chat through AI Wallet on my Claude API key account. Each model call sends the whole conversation again, and the visitor's key pays for it. The wallet reported 0 cached tokens in every call, and the Claude Console shows no cache reads or writes for them.
 
 # What you propose
 
-When a Claude API key account answers, the wallet could send Claude's top level field `"cache_control": { "type": "ephemeral" }`. A site needs no change. If the wallet already does this and only does not report it, `cachedInputTokens` could carry the count.
+When a Claude API key account answers, the wallet could send Claude's top level field `"cache_control": { "type": "ephemeral" }`. A site needs no change.
 
 # What you checked
 
@@ -23,6 +23,8 @@ AI Wallet 0.2.4 in Zen (a Firefox based browser), AI Connect 0.1.29, 28 December
 | 2 | 2 | claude-haiku-5-5 | 8,716 | 0 | 63 |
 | 2 | 3 | claude-haiku-5-5 | 10,808 | 0 | 340 |
 | 3 | 1 | claude-haiku-5-5 | 10,995 | 0 | 448 |
+
+The Claude Console's Caching analytics page shows all of the Claude Haiku 5.5 input on this account as uncached: no reads and no writes.
 
 Claude caches prompts of 512 tokens or more on Claude Haiku 5.5, and every call was longer. I did not test another version of the wallet, or a Claude plan account.
 
