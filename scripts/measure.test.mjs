@@ -1,154 +1,151 @@
-// The measurement against a fake Claude, with the SDK's real loop, guard and session: no key, no network, no cost.
+// The measurement against a played Claude that caches as the docs say: a prompt read up to the longest prefix an
+// earlier call wrote, and the rest written. No network and no spending.
 
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
-import { docsTools, GUARD_POLICY, instructionsFor, PAGE_CHARACTERS, QUESTIONS } from '../shared/docsChat.mjs';
+import * as sdk from '@tensorpass/aiconnect';
+import { answerOf, claudeBody, ClaudeBench, costOf } from './lib/claude.mjs';
 import { Budget } from './lib/openrouter.mjs';
-import { pinnedCheckout } from './lib/pinned.mjs';
 import { resultsPage, summarize } from './lib/summary.mjs';
-import { Bench, estimate, LENGTHS, loadSdk, MODEL, nonceIn, runMeasure } from './measure.mjs';
-import { AUTO } from './probe.mjs';
+import { liveChat, replay, SDK } from './measure.mjs';
 
-const { dir, commit } = pinnedCheckout();
-const sdk = await loadSdk(dir);
-const readme = readFileSync(path.join(dir, 'README.md'), 'utf8');
-const price = { input: 2e-6, output: 1e-5, cacheRead: 1e-7, cacheWrite: 2.5e-6 };
-const prices = new Map([[MODEL, price], ['~anthropic/claude-opus-latest', price]]);
+const readme = readFileSync(path.resolve(import.meta.dirname, '../shared/aiconnect-readme.md'), 'utf8');
+const QUESTIONS = ['What is AI Connect?', 'How do I add it to React?', 'Which packages?'];
 
-// A Claude that searches, reads a page, then answers. It caches as Claude does: only when asked, at the end of the
-// request, and it reads the longest start it holds.
-function fakeClaude({ bodies = [], zeroAt } = {}) {
-  const held = new Map();
-  let served = 0;
-  return async (_url, init) => {
-    const body = JSON.parse(init.body);
-    bodies.push(body);
-    served += 1;
-    const texts = body.messages.map((message) => JSON.stringify(message));
-    const sizes = texts.map((text) => Math.ceil(text.length / 4));
-    const total = sizes.reduce((a, b) => a + b, 0);
-    let read = 0;
-    if (body.cache_control) {
-      for (let end = texts.length; end > 0 && !read; end -= 1) {
-        read = held.get(texts.slice(0, end).join()) ?? 0;
-      }
-      held.set(texts.join(), total);
+// Answers each question after one search and one page. It keeps every cached prefix for as long as `alive` says.
+function playedClaude() {
+  const seen = { bodies: [], cache: [], alive: true };
+  const fetchImpl = async (url, init) => {
+    assert.equal(url, 'https://api.anthropic.com/v1/messages');
+    const { cache_control: field, max_tokens: limit, ...body } = JSON.parse(init.body);
+    seen.bodies.push({ ...body, field, limit });
+    const blocks = [JSON.stringify(body.tools), body.system, ...body.messages.flatMap(({ role, content }) => content.map((part) => role + JSON.stringify(part)))];
+    const tokens = (parts) => parts.reduce((total, part) => total + Math.ceil(part.length / 4), 0);
+    const usage = { input_tokens: tokens(blocks), cache_creation_input_tokens: 0, cache_read_input_tokens: 0, output_tokens: 20 };
+    if (field) {
+      const hit = Math.max(0, ...(seen.alive ? seen.cache : []).filter((cached) => cached.every((part, index) => part === blocks[index])).map(({ length }) => length));
+      usage.cache_read_input_tokens = tokens(blocks.slice(0, hit));
+      usage.cache_creation_input_tokens = tokens(blocks.slice(hit));
+      usage.input_tokens = 0;
+      seen.cache.push(blocks);
     }
-    const written = body.cache_control ? total - read : 0;
-    const input = (total - read - written) * price.input + read * price.cacheRead + written * price.cacheWrite;
-    const since = body.messages.length - 1 - body.messages.findLastIndex(({ role }) => role === 'user');
-    const tool = [['search_docs', { query: 'wallet' }], ['read_page', { page: 'the-site-key' }]][since / 2];
-    const made = tool && { name: tool[0], arguments: JSON.stringify(tool[1]) };
-    const delta = made
-      ? { tool_calls: [{ index: 0, id: `c${served}`, function: made }] } : { content: 'The docs say so.' };
-    const usage = served === zeroAt ? { prompt_tokens: 0, completion_tokens: 0, cost: 0 } : {
-      prompt_tokens: total, completion_tokens: 10, cost: input + 1e-4,
-      prompt_tokens_details: { cached_tokens: read, cache_write_tokens: written },
-      cost_details: { upstream_inference_prompt_cost: input },
-    };
-    const event = {
-      id: 'g', model: MODEL, provider: 'Anthropic', usage,
-      choices: [{ delta, finish_reason: tool ? 'tool_calls' : 'stop' }],
-    };
-    return new Response(`data: ${JSON.stringify(event)}\n\ndata: [DONE]\n\n`);
+    const last = body.messages.at(-1).content;
+    const results = last.filter(({ type }) => type === 'tool_result');
+    const lastText = JSON.stringify(last);
+    const use = (name, input) => ({ stop_reason: 'tool_use', content: [{ type: 'thinking', thinking: '', signature: 's' }, { type: 'tool_use', id: `t${seen.bodies.length}`, name, input }] });
+    const reply = !results.length ? use('search_docs', { query: 'react' })
+      : lastText.includes('score') || lastText.includes('page') && !lastText.includes('```') && body.messages.at(-2).content.some(({ name }) => name === 'search_docs')
+        ? use('read_page', { page: 'what-ai-connect-is' })
+        : { stop_reason: 'end_turn', content: [{ type: 'text', text: 'It is an SDK.' }] };
+    return new Response(JSON.stringify({ model: body.model, usage, ...reply }), { headers: { 'request-id': 'req_1' } });
   };
+  return { seen, fetchImpl };
 }
 
-async function measure({ fetchImpl, limit = 100, ...options } = {}) {
+function benchOf(fetchImpl, limit = 100) {
   const lines = [];
-  const bench = new Bench({
-    key: 'k', prices, budget: new Budget(limit), fetchImpl: fetchImpl ?? fakeClaude(),
-    write: (line) => lines.push({ aiconnectCommit: commit, ...line }),
-  });
-  const chats = await runMeasure({
-    bench, sdk, readme, runId: 'test', repeats: 1, parts: ['core'], expiryGapMs: 0, ...options,
-  });
-  return { lines, chats, bench };
+  const budget = new Budget(limit);
+  const bench = new ClaudeBench({ key: 'sk-ant-test', budget, fetchImpl, retryMs: 0, write: (line) => lines.push({ aiconnectCommit: SDK.commit, ...line }) });
+  return { bench, lines, budget };
 }
 
-test('the ON arm plays the same requests, with only the nonce, the field and the answer limit changed', async () => {
-  const bodies = [];
-  await measure({ fetchImpl: fakeClaude({ bodies }) });
-  const [off, on] = [bodies.filter((body) => !body.cache_control), bodies.filter((body) => body.cache_control)];
-  assert.equal(off.length, 30);
-  assert.equal(on.length, 30);
-  const [offNonce, onNonce] = [nonceIn(off[0]), nonceIn(on[0])];
-  assert.notEqual(offNonce, onNonce);
-  // The fake numbers its calls as it serves them, so the ids are the same in both arms only when the bodies are.
-  off.forEach((body, index) => {
-    const { cache_control: field, max_tokens: limit, ...same } = on[index];
-    assert.deepEqual(field, { type: 'ephemeral' });
-    assert.equal(limit, 16);
-    assert.equal(JSON.stringify(same).replaceAll(onNonce, offNonce), JSON.stringify(body));
+test('the SDK messages become Claude messages, with the tool results of a run in one user turn', () => {
+  const body = claudeBody({ messages: [
+    { role: 'system', content: 'Be brief' }, { role: 'user', content: 'Hi' },
+    { role: 'assistant', content: '', toolCalls: [{ id: 'a', name: 'one', arguments: { x: 1 } }, { id: 'b', name: 'two', arguments: {} }] },
+    { role: 'tool', toolCallId: 'a', name: 'one', content: 'A' }, { role: 'tool', toolCallId: 'b', name: 'two', content: 'B' },
+    { role: 'assistant', content: '' },
+  ], tools: [{ name: 'one', description: 'd', inputSchema: { type: 'object' } }] }, 800);
+  assert.equal(body.system, 'Be brief');
+  assert.deepEqual(body.tools, [{ name: 'one', description: 'd', input_schema: { type: 'object' } }]);
+  assert.deepEqual(body.messages.map(({ role, content }) => [role, content.map(({ type }) => type)]),
+    [['user', ['text']], ['assistant', ['tool_use', 'tool_use']], ['user', ['tool_result', 'tool_result']]]);
+});
+
+test('Claude\'s answer keeps its text and calls, and its input counts the cached and written tokens', () => {
+  const answer = answerOf({ model: 'm', stop_reason: 'tool_use', content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Look' }, { type: 'tool_use', id: 't', name: 'one', input: { q: 1 } }],
+    usage: { input_tokens: 3, cache_creation_input_tokens: 10, cache_read_input_tokens: 100, output_tokens: 7 } });
+  assert.deepEqual(answer, { model: 'm', finishReason: 'toolCalls', message: { role: 'assistant', content: 'Look', toolCalls: [{ id: 't', name: 'one', arguments: { q: 1 } }] },
+    usage: { inputTokens: 113, outputTokens: 7, cachedInputTokens: 100 } });
+});
+
+test('the cost of a call follows the prices of the docs', () => {
+  const million = { input_tokens: 1e6, cache_creation_input_tokens: 1e6, cache_read_input_tokens: 1e6, output_tokens: 1e6 };
+  const { input, total } = costOf(million);
+  assert.equal(input.toFixed(4), '4.6000');
+  assert.equal(total.toFixed(4), '14.6000');
+});
+
+test('the ON arm sends the requests of the OFF arm again with a new nonce and the field, and reads the cache', async () => {
+  const { seen, fetchImpl } = playedClaude();
+  const { bench, lines, budget } = benchOf(fetchImpl);
+  const meta = { run: 'r', repeat: 1 };
+  const chat = await liveChat(bench, sdk, { meta: { ...meta, arm: 'off' }, questions: QUESTIONS, readme });
+  assert.equal(chat.error, null);
+  assert.equal(chat.answered, 3);
+  await replay(bench, { meta: { ...meta, arm: 'on' }, nonce: chat.nonce, requests: chat.requests });
+  const half = seen.bodies.length / 2;
+  const [off, on] = [seen.bodies.slice(0, half), seen.bodies.slice(half)];
+  assert.ok(off.every(({ field, limit }) => field === undefined && limit === 800));
+  assert.ok(on.every(({ field, limit }) => field.type === 'ephemeral' && limit === 16));
+  const nonceOf = ({ system }) => /Session ([0-9a-f-]{36})\./.exec(system)[1];
+  assert.notEqual(nonceOf(off[0]), nonceOf(on[0]));
+  on.forEach((body, index) => assert.equal(JSON.stringify(body.messages), JSON.stringify(off[index].messages)));
+
+  const summary = summarize(lines, { lengths: [1, 3, 5], commit: SDK.commit });
+  assert.deepEqual(summary.rows.map(({ questions, repeats }) => [questions, repeats]), [[1, 1], [3, 1]]);
+  assert.ok(summary.rows[1].inputSaving.median > summary.rows[0].inputSaving.median);
+  assert.equal(summary.recorded, null);
+  assert.equal(summary.spent.toFixed(9), budget.spent.toFixed(9));
+  assert.match(resultsPage(summary, SDK), /\| 3 \| 1 \|/);
+});
+
+test('the race plays the run whose saving is the median, and the first calls alone cost more', () => {
+  const line = (run, arm, question, read, call) => ({
+    aiconnectCommit: SDK.commit, run, repeat: 1, arm, question, call, status: 200, error: null, finishReason: 'stop', at: run, cost: 1,
+    claudeUsage: { input_tokens: 10, cache_read_input_tokens: read }, inputCost: arm === 'off' ? 1 : 1.25 - read / 10,
   });
+  const run = (name, read) => ['off', 'on'].flatMap((arm) => [1, 2, 3, 4, 5].map((question) => line(name, arm, question, arm === 'on' && question > 1 ? read : 0, question)));
+  const summary = summarize([...run('a', 9), ...run('b', 5), ...run('c', 7)], { lengths: [5], commit: SDK.commit });
+  assert.equal(summary.recorded.run, 'c');
+  assert.equal(summary.recorded.questions.length, 5);
+  assert.equal(summary.oneCall.inputSaving.median, -0.25);
 });
 
-test('the summary compares both arms at each length, and a chat of one question may lose', async () => {
-  const { lines } = await measure({ repeats: 2 });
-  const { rows, claudeProviders } = summarize(lines, { lengths: LENGTHS, commit });
-  assert.deepEqual(rows.map((row) => [row.questions, row.repeats]), [[1, 2], [3, 2], [5, 2], [10, 2]]);
-  assert.deepEqual(rows.map((row) => row.off.calls.median), [3, 9, 15, 30]);
-  assert.ok(rows[3].inputSaving.median > rows[1].inputSaving.median);
-  assert.ok(rows[3].billSaving.median < rows[3].inputSaving.median);
-  assert.deepEqual(claudeProviders, { Anthropic: 120 });
+test('a gap past the cache\'s life writes the whole prompt again', async () => {
+  const { seen, fetchImpl } = playedClaude();
+  const { bench, lines } = benchOf(fetchImpl);
+  const meta = { run: 'r', repeat: 1 };
+  const chat = await liveChat(bench, sdk, { meta: { ...meta, arm: 'off' }, questions: QUESTIONS, readme });
+  await replay(bench, { meta: { ...meta, arm: 'expired' }, nonce: chat.nonce, requests: chat.requests, gapBefore: 3, gapMs: 360_000, wait: async (ms) => {
+    assert.equal(ms, 360_000);
+    seen.cache.length = 0;
+  } });
+  const third = lines.find(({ arm, question }) => arm === 'expired' && question === 3);
+  assert.equal(third.claudeUsage.cache_read_input_tokens, 0);
+  assert.ok(summarize(lines, { lengths: [3], commit: SDK.commit }).expired.inputSaving.median < 1);
 });
 
-test('a call with no token count leaves its chat length out instead of counting as free', async () => {
-  const { lines } = await measure({ fetchImpl: fakeClaude({ zeroAt: 40 }) });
-  const { rows, unmeasuredCalls } = summarize(lines, { lengths: LENGTHS, commit });
-  assert.equal(unmeasuredCalls, 1);
-  assert.equal(rows[3].repeats, 0);
+test('the run stops before a call the budget does not cover', async () => {
+  const { seen, fetchImpl } = playedClaude();
+  const { bench } = benchOf(fetchImpl, 0.02);
+  const chat = await liveChat(bench, sdk, { meta: { run: 'r', repeat: 1, arm: 'off' }, questions: QUESTIONS, readme });
+  assert.match(chat.error, /the budget is used up/);
+  assert.ok(seen.bodies.length >= 1 && seen.bodies.length < 9);
 });
 
-test('the live, expired and auto arms carry the field, and the auto calls name the model that answered', async () => {
-  const bodies = [];
-  const { lines, chats } = await measure({
-    fetchImpl: fakeClaude({ bodies }), parts: ['core', 'live', 'expiry', 'auto'],
+test('a refusal is written without the key, and an overload is tried once more', async () => {
+  let calls = 0;
+  const overloaded = benchOf(async () => {
+    calls += 1;
+    return new Response('{"error":"overloaded"}', { status: 529 });
   });
-  const count = (arm) => lines.filter((line) => line.arm === arm).length;
-  assert.deepEqual(['off', 'on', 'expired', 'live-on', 'auto-on'].map(count), [30, 30, 9, 15, 45]);
-  assert.equal(bodies.filter((body) => !body.cache_control).length, 30);
-  assert.equal(bodies.filter((body) => body.model === AUTO).length, 45);
-  const summary = summarize(lines, { lengths: LENGTHS, commit });
-  assert.deepEqual([summary.auto.chats, summary.auto.claudeCalls, summary.auto.calls], [3, 45, 45]);
-  assert.equal(summary.expired.questions, 3);
-  assert.ok(chats.every((chat) => chat.error === null));
-  const page = resultsPage(summary);
-  assert.match(page, /^# .*Claude/);
-  assert.doesNotMatch(page, /undefined|NaN|null/);
-});
-
-test('the run stops at the budget, and an account out of credit stops at once', async () => {
-  const short = await measure({ limit: 0.05 });
-  assert.ok(short.bench.budget.spent <= 0.05);
-  assert.match(short.bench.stopped, /budget/);
-  const broke = await measure({ fetchImpl: async () => new Response('{"error":{"message":"no"}}', { status: 402 }) });
-  assert.equal(broke.lines.length, 1);
-  assert.match(broke.bench.stopped, /no credit left/);
-});
-
-test('no question of the chat trips the SDK\'s question guard', () => {
-  const guard = sdk.createChatGuard(GUARD_POLICY);
-  assert.equal(QUESTIONS.length, 10);
-  QUESTIONS.forEach((question) => assert.deepEqual(guard.checkQuestion(question), { ok: true }, question));
-});
-
-test('search_docs gives 8 short matches and read_page one section of at most 8,000 characters', async () => {
-  const tools = docsTools(readme);
-  const matches = JSON.parse(await tools.callTool('search_docs', { query: 'tool approval second factor' }));
-  assert.equal(matches.length, 8);
-  assert.ok(matches.some(({ page }) => page === 'tool-approval'));
-  assert.ok(matches.every(({ text }) => text.length <= 220));
-  const page = await tools.callTool('read_page', { page: 'tool-approval' });
-  assert.ok(page.startsWith('### Tool approval') && page.length === PAGE_CHARACTERS);
-  assert.match(await tools.callTool('read_page', { page: 'nothing' }), /No page/);
-});
-
-test('the estimate grows with the repeats, and the most is above the usual', () => {
-  const one = estimate({ prices, readme, repeats: 1, parts: ['core'] });
-  const three = estimate({ prices, readme, repeats: 3, parts: ['core'] });
-  assert.ok(one.most > one.usual && Math.abs(three.usual - 3 * one.usual) < 1e-9);
-  assert.match(instructionsFor('n'), /^Session n\./);
+  await assert.rejects(overloaded.bench.call({ model: 'm', max_tokens: 1, messages: [] }, {}), /529/);
+  assert.equal(calls, 2);
+  const refused = benchOf(async () => new Response('bad key sk-ant-abc-123', { status: 401 }));
+  await assert.rejects(refused.bench.call({ model: 'm', max_tokens: 1, messages: [] }, {}), /401/);
+  assert.equal(refused.lines[0].error, 'bad key [key]');
+  assert.equal(refused.lines[0].cost, 0);
 });

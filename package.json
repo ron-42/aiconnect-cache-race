@@ -7,14 +7,28 @@
     "node": ">=26"
   },
   "scripts": {
-    "test": "node --test \"scripts/**/*.test.mjs\"",
-    "probe:estimate": "node scripts/probe.mjs --estimate",
-    "probe": "node --env-file=.env scripts/probe.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\" \"tests/**/*.test.mjs\"",
     "measure:estimate": "node scripts/measure.mjs --estimate",
     "measure": "node --env-file=.env scripts/measure.mjs",
-    "wallet-check": "node scripts/wallet-check.mjs"
+    "results": "node scripts/measure.mjs --summarize",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run results && tsc --noEmit && vite build"
   },
   "devDependencies": {
-    "playwright": "^1.66.1"
-  }
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "^1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "6.0.1",
+    "@tensorpass/aiconnect": "0.1.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "description": "What prompt caching saves on Claude in AI Connect chats",
+  "license": "Apache-2.0"
 }

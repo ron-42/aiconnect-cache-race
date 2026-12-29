@@ -1,1 +1,1 @@
-Claude Opus 5.6: ran the setup and the Phase 0 checks, wrote .gitignore, .env.example, NOTES.md, results/ci-main-2026-12-28.txt, the probe and measurement scripts, their helpers and tests, the docs chat and the wallet check page
+Claude Opus 5.6: ran the setup and the checks, wrote the patch and its tests, the probe, the measurement, the race page, their tests and the drafts of every text. Ronak Bhalgami set the plan, the scope and the limits.

@@ -1,0 +1,468 @@
+{
+  "aiconnectCommit": "24311fbb32c3eb40ed950b17cacc3278eb0309df",
+  "firstCall": "2026-12-28T20:24:16.764Z",
+  "lastCall": "2026-12-28T20:31:35.099Z",
+  "model": "claude-sonnet-5-6",
+  "calls": 102,
+  "failedCalls": 0,
+  "spent": 1.1271876999999992,
+  "rows": [
+    {
+      "questions": 1,
+      "repeats": 3,
+      "off": {
+        "calls": {
+          "median": 3,
+          "min": 3,
+          "max": 4
+        },
+        "inputTokens": {
+          "median": 7637,
+          "min": 7616,
+          "max": 10813
+        },
+        "cachedTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "cacheWriteTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "inputCost": {
+          "median": 0.015274,
+          "min": 0.015232,
+          "max": 0.021626
+        }
+      },
+      "on": {
+        "calls": {
+          "median": 3,
+          "min": 3,
+          "max": 4
+        },
+        "inputTokens": {
+          "median": 7634,
+          "min": 7607,
+          "max": 10805
+        },
+        "cachedTokens": {
+          "median": 3651,
+          "min": 3636,
+          "max": 6717
+        },
+        "cacheWriteTokens": {
+          "median": 3975,
+          "min": 3963,
+          "max": 4078
+        },
+        "inputCost": {
+          "median": 0.0103186,
+          "min": 0.0102871,
+          "max": 0.010886700000000001
+        }
+      },
+      "inputSaving": {
+        "median": 0.3246389180672269,
+        "min": 0.32443367814586876,
+        "max": 0.49659206510681586
+      },
+      "billSaving": {
+        "median": 0.23737039170506924,
+        "min": 0.23525446259020122,
+        "max": 0.3855291499138426
+      }
+    },
+    {
+      "questions": 3,
+      "repeats": 3,
+      "off": {
+        "calls": {
+          "median": 8,
+          "min": 8,
+          "max": 8
+        },
+        "inputTokens": {
+          "median": 41698,
+          "min": 36151,
+          "max": 41747
+        },
+        "cachedTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "cacheWriteTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "inputCost": {
+          "median": 0.083396,
+          "min": 0.072302,
+          "max": 0.083494
+        }
+      },
+      "on": {
+        "calls": {
+          "median": 8,
+          "min": 8,
+          "max": 8
+        },
+        "inputTokens": {
+          "median": 41690,
+          "min": 36135,
+          "max": 41723
+        },
+        "cachedTokens": {
+          "median": 32740,
+          "min": 28126,
+          "max": 32743
+        },
+        "cacheWriteTokens": {
+          "median": 8928,
+          "min": 7987,
+          "max": 8958
+        },
+        "inputCost": {
+          "median": 0.025638,
+          "min": 0.0228241,
+          "max": 0.0257133
+        }
+      },
+      "inputSaving": {
+        "median": 0.6920341581431001,
+        "min": 0.6843227019999447,
+        "max": 0.6925751834620365
+      },
+      "billSaving": {
+        "median": 0.5769684134817095,
+        "min": 0.5558565137284861,
+        "max": 0.5773220494784381
+      }
+    },
+    {
+      "questions": 5,
+      "repeats": 3,
+      "off": {
+        "calls": {
+          "median": 11,
+          "min": 11,
+          "max": 12
+        },
+        "inputTokens": {
+          "median": 73020,
+          "min": 64469,
+          "max": 84188
+        },
+        "cachedTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "cacheWriteTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "inputCost": {
+          "median": 0.14604,
+          "min": 0.128938,
+          "max": 0.168376
+        }
+      },
+      "on": {
+        "calls": {
+          "median": 11,
+          "min": 11,
+          "max": 12
+        },
+        "inputTokens": {
+          "median": 72987,
+          "min": 64447,
+          "max": 84176
+        },
+        "cachedTokens": {
+          "median": 60549,
+          "min": 52983,
+          "max": 71074
+        },
+        "cacheWriteTokens": {
+          "median": 12406,
+          "min": 11432,
+          "max": 13068
+        },
+        "inputCost": {
+          "median": 0.037133900000000004,
+          "min": 0.033942299999999995,
+          "max": 0.0398454
+        }
+      },
+      "inputSaving": {
+        "median": 0.7457278827718433,
+        "min": 0.7367548744357754,
+        "max": 0.7633546348648264
+      },
+      "billSaving": {
+        "median": 0.6346509324009324,
+        "min": 0.6165829374042631,
+        "max": 0.6657339977002683
+      }
+    },
+    {
+      "questions": 10,
+      "repeats": 1,
+      "off": {
+        "calls": {
+          "median": 21,
+          "min": 21,
+          "max": 21
+        },
+        "inputTokens": {
+          "median": 254440,
+          "min": 254440,
+          "max": 254440
+        },
+        "cachedTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "cacheWriteTokens": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "inputCost": {
+          "median": 0.50888,
+          "min": 0.50888,
+          "max": 0.50888
+        }
+      },
+      "on": {
+        "calls": {
+          "median": 21,
+          "min": 21,
+          "max": 21
+        },
+        "inputTokens": {
+          "median": 254419,
+          "min": 254419,
+          "max": 254419
+        },
+        "cachedTokens": {
+          "median": 230380,
+          "min": 230380,
+          "max": 230380
+        },
+        "cacheWriteTokens": {
+          "median": 23977,
+          "min": 23977,
+          "max": 23977
+        },
+        "inputCost": {
+          "median": 0.08310449999999998,
+          "min": 0.08310449999999998,
+          "max": 0.08310449999999998
+        }
+      },
+      "inputSaving": {
+        "median": 0.8366913614211602,
+        "min": 0.8366913614211602,
+        "max": 0.8366913614211602
+      },
+      "billSaving": {
+        "median": 0.762259877902501,
+        "min": 0.762259877902501,
+        "max": 0.762259877902501
+      }
+    }
+  ],
+  "oneCall": {
+    "repeats": 3,
+    "inputSaving": {
+      "median": -0.24723974763406953,
+      "min": -0.24826923076923113,
+      "max": -0.24633204633204664
+    }
+  },
+  "expired": {
+    "questions": 3,
+    "repeats": 1,
+    "off": {
+      "calls": {
+        "median": 8,
+        "min": 8,
+        "max": 8
+      },
+      "inputTokens": {
+        "median": 36151,
+        "min": 36151,
+        "max": 36151
+      },
+      "cachedTokens": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cacheWriteTokens": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "inputCost": {
+        "median": 0.072302,
+        "min": 0.072302,
+        "max": 0.072302
+      }
+    },
+    "on": {
+      "calls": {
+        "median": 8,
+        "min": 8,
+        "max": 8
+      },
+      "inputTokens": {
+        "median": 36143,
+        "min": 36143,
+        "max": 36143
+      },
+      "cachedTokens": {
+        "median": 20628,
+        "min": 20628,
+        "max": 20628
+      },
+      "cacheWriteTokens": {
+        "median": 15493,
+        "min": 15493,
+        "max": 15493
+      },
+      "inputCost": {
+        "median": 0.04083930000000001,
+        "min": 0.04083930000000001,
+        "max": 0.04083930000000001
+      }
+    },
+    "inputSaving": {
+      "median": 0.4351567038256202,
+      "min": 0.4351567038256202,
+      "max": 0.4351567038256202
+    },
+    "billSaving": {
+      "median": 0.3534658248326068,
+      "min": 0.3534658248326068,
+      "max": 0.3534658248326068
+    }
+  },
+  "liveOn": {
+    "calls": 7,
+    "inputTokens": 33481,
+    "cachedTokens": 24692,
+    "cacheWriteTokens": 8769,
+    "inputCost": 0.024431700000000004,
+    "outputCost": 0.01524,
+    "questions": 3
+  },
+  "recorded": {
+    "run": "2026-12-28T20:25:27Z",
+    "questions": [
+      {
+        "question": 1,
+        "off": {
+          "calls": 3,
+          "inputTokens": 7616,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "inputCost": 0.015232,
+          "outputCost": 0.005600000000000001
+        },
+        "on": {
+          "calls": 3,
+          "inputTokens": 7607,
+          "cachedTokens": 3636,
+          "cacheWriteTokens": 3963,
+          "inputCost": 0.0102871,
+          "outputCost": 0.0004800000000000004
+        }
+      },
+      {
+        "question": 2,
+        "off": {
+          "calls": 3,
+          "inputTokens": 17188,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "inputCost": 0.034376,
+          "outputCost": 0.0067500000000000025
+        },
+        "on": {
+          "calls": 3,
+          "inputTokens": 17179,
+          "cachedTokens": 13677,
+          "cacheWriteTokens": 3494,
+          "inputCost": 0.010118700000000001,
+          "outputCost": 0.0004800000000000004
+        }
+      },
+      {
+        "question": 3,
+        "off": {
+          "calls": 2,
+          "inputTokens": 16943,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "inputCost": 0.033886,
+          "outputCost": 0.004240000000000001
+        },
+        "on": {
+          "calls": 2,
+          "inputTokens": 16937,
+          "cachedTokens": 15430,
+          "cacheWriteTokens": 1501,
+          "inputCost": 0.0053075,
+          "outputCost": 0.00031999999999999997
+        }
+      },
+      {
+        "question": 4,
+        "off": {
+          "calls": 1,
+          "inputTokens": 9289,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "inputCost": 0.018578,
+          "outputCost": 0.003380000000000001
+        },
+        "on": {
+          "calls": 1,
+          "inputTokens": 9286,
+          "cachedTokens": 8958,
+          "cacheWriteTokens": 324,
+          "inputCost": 0.0017138000000000001,
+          "outputCost": 0.00015999999999999999
+        }
+      },
+      {
+        "question": 5,
+        "off": {
+          "calls": 2,
+          "inputTokens": 21984,
+          "cachedTokens": 0,
+          "cacheWriteTokens": 0,
+          "inputCost": 0.043968,
+          "outputCost": 0.005590000000000001
+        },
+        "on": {
+          "calls": 2,
+          "inputTokens": 21978,
+          "cachedTokens": 18848,
+          "cacheWriteTokens": 3124,
+          "inputCost": 0.0097068,
+          "outputCost": 0.0003200000000000004
+        }
+      }
+    ]
+  }
+}
