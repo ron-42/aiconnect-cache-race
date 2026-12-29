@@ -77,7 +77,7 @@ I also saw it in the demo in Chromium 161, on main at `d7b0f1e`, with the answer
 
 `~anthropic/claude-sonnet-latest` gave the same picture.
 
-**3. What a whole chat costs.** My OpenRouter credit ran out, so I measured this on Claude's API directly, with Claude Sonnet 5.6 and the loop and guard of AI Connect 0.1.29. Median of the runs, with the range in brackets:
+**3. What whole chats cost on Claude's own API.** I ran the chats with my own Claude API key: 102 calls to Claude Sonnet 5.6, none failed, with the loop and guard of AI Connect 0.1.29. The field is the same one, and Claude's API reports the cache reads and writes itself. Median of the runs, with the range in brackets:
 
 | Questions | Runs | Input cost now | With caching | Saving on input |
 |---|---|---|---|---|
@@ -86,9 +86,11 @@ I also saw it in the demo in Chromium 161, on main at `d7b0f1e`, with the answer
 | 5 | 3 | 14.6¢ | 3.7¢ | 75% (74% to 76%) |
 | 10 | 1 | 50.9¢ | 8.3¢ | 84% |
 
+The Claude Console shows the same totals as my records for these calls: 389,232 tokens read from the cache and 72,077 written.
+
 Answers are not cheaper, so the whole bill of the 5-question chat falls by 63%, not 75%. The cache lives 5 minutes: with a 6 minute break before question 3, the saving over 3 questions was 44%.
 
-**What this does not show:** I tested one model and one kind of chat, with few runs, and no whole chat through OpenRouter.
+**What this does not show:** I tested one model and one kind of chat, with few runs. The whole chats ran on Claude's API, not through OpenRouter, where my credit ran out after the test in point 2.
 
 [Page with the recorded run](https://ron-42.github.io/aiconnect-cache-race/), [code, method and raw results](https://github.com/ron-42/aiconnect-cache-race).
 
@@ -96,6 +98,8 @@ Answers are not cheaper, so the whole bill of the 5-question chat falls by 63%, 
 
 - #1429 and #1430: cache writes in the usage of an Anthropic answer.
 - #1572: shows the visitor what a question cost.
+
+AI Wallet does not cache on a Claude API key either. In one 3-question chat, AI Wallet 0.2.4 reported 0 cached tokens in all 7 calls, and the Claude Console shows no cache reads or writes for them. The wallet's code is not in this repository, so I will describe that in its own issue.
 
 # AI models
 

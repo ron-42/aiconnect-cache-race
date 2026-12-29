@@ -20,7 +20,8 @@
 | 9 open pull requests, no conflict | pull request | `results/open-prs-2026-12-29.txt` |
 | The whole bill of the 5-question chat falls by 63% (63.47%, 3 runs) | issue | `results/summary.json`, `billSaving` |
 | 2.87¢ and 1.86¢ of input for two calls through OpenRouter | issue | `results/probe-2026-12-28.json`, `totalInputCost` |
-| 0 cached tokens in 7 wallet calls | reply, wallet issue | `results/wallet-check-2026-12-28.json`, and the Claude Console's counts in `results/wallet-check.md` |
+| 389,232 read and 72,077 written, the same in the Claude Console | issue | `results/console-check.md` |
+| 0 cached tokens in 7 wallet calls | reply, issue, wallet issue | `results/wallet-check-2026-12-28.json`, and the Claude Console's counts in `results/wallet-check.md` |
 | About 9 calls | page | An estimate for the visitor, not a measurement. Our own 3-question chats took 7 or 8 calls |
 
 ## Searches for secrets
