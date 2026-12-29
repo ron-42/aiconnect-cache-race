@@ -1,0 +1,101 @@
+{
+  "tool": "wallet-check",
+  "sdk": "0.1.29",
+  "started": "2026-12-28T20:49:19.252Z",
+  "finished": "2026-12-28T20:49:35.330Z",
+  "modelPickedByHand": false,
+  "providerName": "Claude",
+  "walletModel": "claude-haiku-5-5",
+  "complete": true,
+  "failure": null,
+  "calls": [
+    {
+      "question": 1,
+      "call": 1,
+      "model": "claude-haiku-5-5",
+      "finishReason": "toolCalls",
+      "usage": {
+        "inputTokens": 4368,
+        "outputTokens": 181,
+        "cachedInputTokens": 0
+      },
+      "ms": 2606
+    },
+    {
+      "question": 1,
+      "call": 2,
+      "model": "claude-haiku-5-5",
+      "finishReason": "toolCalls",
+      "usage": {
+        "inputTokens": 5322,
+        "outputTokens": 54,
+        "cachedInputTokens": 0
+      },
+      "ms": 2043
+    },
+    {
+      "question": 1,
+      "call": 3,
+      "model": "claude-haiku-5-5",
+      "finishReason": "stop",
+      "usage": {
+        "inputTokens": 7588,
+        "outputTokens": 241,
+        "cachedInputTokens": 0
+      },
+      "ms": 2819
+    },
+    {
+      "question": 2,
+      "call": 1,
+      "model": "claude-haiku-5-5",
+      "finishReason": "toolCalls",
+      "usage": {
+        "inputTokens": 7778,
+        "outputTokens": 128,
+        "cachedInputTokens": 0
+      },
+      "ms": 1724
+    },
+    {
+      "question": 2,
+      "call": 2,
+      "model": "claude-haiku-5-5",
+      "finishReason": "toolCalls",
+      "usage": {
+        "inputTokens": 8716,
+        "outputTokens": 63,
+        "cachedInputTokens": 0
+      },
+      "ms": 1050
+    },
+    {
+      "question": 2,
+      "call": 3,
+      "model": "claude-haiku-5-5",
+      "finishReason": "stop",
+      "usage": {
+        "inputTokens": 10808,
+        "outputTokens": 340,
+        "cachedInputTokens": 0
+      },
+      "ms": 2372
+    },
+    {
+      "question": 3,
+      "call": 1,
+      "model": "claude-haiku-5-5",
+      "finishReason": "stop",
+      "usage": {
+        "inputTokens": 10995,
+        "outputTokens": 448,
+        "cachedInputTokens": 0
+      },
+      "ms": 3379
+    }
+  ],
+  "verdict": {
+    "code": "zero",
+    "text": "The wallet reports 0 cached input tokens in every call. Confirm this in the Claude Console before you claim it."
+  }
+}

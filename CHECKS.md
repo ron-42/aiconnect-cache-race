@@ -18,6 +18,7 @@
 | The failing test on main | pull request | `results/patch-tests-on-main.txt` |
 | The five commands pass, 2,718 tests | STATUS | `results/patch-ci-2026-12-29.txt` |
 | 9 open pull requests, no conflict | pull request | `results/open-prs-2026-12-29.txt` |
+| 0 cached tokens in 7 wallet calls | reply, wallet issue | `results/wallet-check-2026-12-28.json` |
 | About 9 calls | page | An estimate for the visitor, not a measurement. Our own 3-question chats took 7 or 8 calls |
 
 ## Searches for secrets
