@@ -14,6 +14,8 @@ AI Wallet 0.2.4 in Zen (a Firefox based browser), 28 December 2026 (UTC). AI Con
 
 - The wallet reported 0 cached tokens in all 7 calls, over 55,575 input tokens.
 - Every call was above 512 tokens, the smallest prompt Claude Haiku 5.5 caches (Claude's docs, read on 28 December 2026).
-- These are the counts the wallet gives the page. They are not yet confirmed in the Claude Console.
+- The Claude Console shows the calls on the same API key as our own measurement: Claude Haiku 5.5, 28 December, 0.0084 USD (read on 29 December, from a screenshot). So the wallet used the API key account, not a plan.
+- That cost fits calls without caching. At Claude's list prices, the 9 calls the page counted in both runs cost 0.0073 USD without caching, 0.0033 USD with a working cache, and 0.0089 USD if every call wrote the cache and none read it. The Console also bills the call the guard stopped, whose tokens we do not know.
+- The Console's own count of cache reads and writes was not looked at.
 - An earlier run stopped after 2 calls, when the answer guard blocked a link. It is not used.
 - Another version of the wallet, such as the one for Chrome, may behave differently.
