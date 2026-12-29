@@ -18,6 +18,8 @@
 | The failing test on main | pull request | `results/patch-tests-on-main.txt` |
 | The five commands pass, 2,718 tests | STATUS | `results/patch-ci-2026-12-29.txt` |
 | 9 open pull requests, no conflict | pull request | `results/open-prs-2026-12-29.txt` |
+| The whole bill of the 5-question chat falls by 63% (63.47%, 3 runs) | issue | `results/summary.json`, `billSaving` |
+| 2.87¢ and 1.86¢ of input for two calls through OpenRouter | issue | `results/probe-2026-12-28.json`, `totalInputCost` |
 | 0 cached tokens in 7 wallet calls | reply, wallet issue | `results/wallet-check-2026-12-28.json`, and the Claude Console's counts in `results/wallet-check.md` |
 | About 9 calls | page | An estimate for the visitor, not a measurement. Our own 3-question chats took 7 or 8 calls |
 
