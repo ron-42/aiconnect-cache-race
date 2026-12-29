@@ -2,7 +2,7 @@
 
 | Step | State |
 |---|---|
-| 3 Key and wallet moment | Key: done. Wallet check: done, 7 calls, 0 cached tokens (`results/wallet-check.md`). Still open: the wallet version, and the check in the Claude Console |
+| 3 Key and wallet moment | Key: done. Wallet check: done, 7 calls, 0 cached tokens (`results/wallet-check.md`). AI Wallet 0.2.4. Still open: the check in the Claude Console, which did not show the calls yet |
 | 4.1 Patch | Done. Branch `openrouter-prompt-cache`, one local commit on `upstream/main` `d7b0f1e`. The five commands pass, 2,718 tests |
 | 4.1 Browser proof | Done. Real requests, simulated answers, in `results/browser/` |
 | 4.1 Conflicts | Done. 9 open pull requests touch the same files, and none conflicts |

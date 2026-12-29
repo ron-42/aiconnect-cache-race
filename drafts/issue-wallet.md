@@ -12,7 +12,7 @@ When a Claude API key account answers, the wallet could send Claude's top level 
 
 # What you checked
 
-AI Wallet WALLET-VERSION in Zen (a Firefox based browser), AI Connect 0.1.29, 28 December 2026 (UTC), one run:
+AI Wallet 0.2.4 in Zen (a Firefox based browser), AI Connect 0.1.29, 28 December 2026 (UTC), one run:
 
 | Question | Call | Model | Input tokens | Cached | Output |
 |---|---|---|---|---|---|

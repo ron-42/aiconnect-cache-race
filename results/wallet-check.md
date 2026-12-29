@@ -1,6 +1,6 @@
 # AI Wallet check
 
-AI Wallet WALLET-VERSION in Zen (a Firefox based browser), 28 December 2026 (UTC). AI Connect 0.1.29 from npm. One run of 3 questions on a Claude account, answered by claude-haiku-5-5. Raw file: `wallet-check-2026-12-28.json`.
+AI Wallet 0.2.4 in Zen (a Firefox based browser), 28 December 2026 (UTC). AI Connect 0.1.29 from npm. One run of 3 questions on a Claude account, answered by claude-haiku-5-5. Raw file: `wallet-check-2026-12-28.json`.
 
 | Question | Call | Model | Input tokens | Cached | Output |
 |---|---|---|---|---|---|
